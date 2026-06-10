@@ -1,4 +1,4 @@
-# Wahlorientierungshilfe - Static Website
+# Repo von Kladoamt.de
 Eine vereinfachte statische Variante des Wahlorientierungsporjekts für das STZ-Kladow, die Webseite wird mithilfe von Jinja2 pre-renderd.
 
 ## Projektstruktur
