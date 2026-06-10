@@ -1,0 +1,1458 @@
+{
+  "title": "Wahl zum 20. Abgeordnetenhaus Berlins und der Bezirksverordnetenversammlungen Spandau",
+  "description": "Finde heraus, welche Partei am besten zu deinen Überzeugungen passt",
+  "rating_type": "yes_no_neutral",
+  "questions": [
+    {
+      "uid": "q1",
+      "text": "Deutschland soll die Ukraine weiterhin militärisch und humanitär unterstützen.",
+      "description": "",
+      "category": "Überregional",
+      "subcategories": [
+        "Außenpolitik",
+        "Verteidigung",
+        "Europa"
+      ]
+    },
+    {
+      "uid": "q2",
+      "text": "Deutschland soll sich kompromisslos hinter das internationale Völkerrecht stellen und dieses aktiv vertreten.",
+      "description": "",
+      "category": "Überregional",
+      "subcategories": [
+        "Außenpolitik",
+        "Rechtsstaat"
+      ]
+    },
+    {
+      "uid": "q3",
+      "text": "Deutschland soll sich bedingungslos für die Einhaltung der Ziele des Pariser Klimaabkommens einsetzen.",
+      "description": "",
+      "category": "Überregional",
+      "subcategories": [
+        "Umwelt",
+        "Klimaschutz",
+        "Internationale Politik"
+      ]
+    },
+    {
+      "uid": "q4",
+      "text": "Die EU soll sich wirtschaftlich und militärisch stärker von den USA unabhängig machen.",
+      "description": "",
+      "category": "Überregional",
+      "subcategories": [
+        "Außenpolitik",
+        "Europa",
+        "Verteidigung",
+        "Wirtschaft"
+      ]
+    },
+    {
+      "uid": "q5",
+      "text": "Die allgemeine Wehrpflicht soll wieder eingeführt werden.",
+      "description": "",
+      "category": "Überregional",
+      "subcategories": [
+        "Verteidigung",
+        "Innenpolitik"
+      ]
+    },
+    {
+      "uid": "q6",
+      "text": "Der Führerschein ab 16 sollte eingeführt werden.",
+      "description": "",
+      "category": "Überregional",
+      "subcategories": [
+        "Mobilität",
+        "Jugend",
+        "Verkehr"
+      ]
+    },
+    {
+      "uid": "q7",
+      "text": "Die Gesetze zur Migrationspolitik sollen verschärft und die Zuwanderung drastisch reduziert werden.",
+      "description": "",
+      "category": "Überregional",
+      "subcategories": [
+        "Innenpolitik",
+        "Migration",
+        "Sicherheit"
+      ]
+    },
+    {
+      "uid": "q8",
+      "text": "Deutschland soll eine wichtigere Rolle in der NATO einnehmen.",
+      "description": "",
+      "category": "Überregional",
+      "subcategories": [
+        "Außenpolitik",
+        "Verteidigung",
+        "Sicherheit"
+      ]
+    },
+    {
+      "uid": "q9",
+      "text": "Umweltschutz und Nachhaltigkeit müssen vermehrt auch gesetzlich durchgesetzt werden.",
+      "description": "",
+      "category": "Überregional",
+      "subcategories": [
+        "Umwelt",
+        "Nachhaltigkeit",
+        "Rechtsstaat"
+      ]
+    },
+    {
+      "uid": "q10",
+      "text": "Um Kriminalität besser bekämpfen zu können, soll die Strafgesetzgebung verschärft werden.",
+      "description": "",
+      "category": "Überregional",
+      "subcategories": [
+        "Innenpolitik",
+        "Sicherheit",
+        "Justiz"
+      ]
+    },
+    {
+      "uid": "q11",
+      "text": "Soziale Medien sollten für Unter-16-Jährige verboten werden.",
+      "description": "",
+      "category": "Überregional",
+      "subcategories": [
+        "Jugend",
+        "Digitales",
+        "Gesundheit"
+      ]
+    },
+    {
+      "uid": "q12",
+      "text": "Das bestehende Gesetz zur Legalisierung von Cannabis soll abgeschafft werden.",
+      "description": "",
+      "category": "Überregional",
+      "subcategories": [
+        "Gesundheit",
+        "Innenpolitik",
+        "Drogen"
+      ]
+    },
+    {
+      "uid": "q13",
+      "text": "Das Renteneintrittsalter soll an die Lebenserwartung angepasst werden.",
+      "description": "",
+      "category": "Überregional",
+      "subcategories": [
+        "Soziales",
+        "Rente",
+        "Demografie"
+      ]
+    },
+    {
+      "uid": "q14",
+      "text": "Politische Bildung muss an den Berliner / deutschen Schulen eine größere Rolle spielen, um dem Ziel, mündige Bürger zu erziehen, gerecht zu werden.",
+      "description": "",
+      "category": "Land Berlin",
+      "subcategories": [
+        "Bildung",
+        "Demokratie",
+        "Schule"
+      ]
+    },
+    {
+      "uid": "q15",
+      "text": "Das Land Berlin soll mehr in die Bildung investieren, um bessere Teilhabe und Chancengleichheit auch für sozial Benachteiligte zu ermöglichen.",
+      "description": "",
+      "category": "Land Berlin",
+      "subcategories": [
+        "Bildung",
+        "Soziales",
+        "Chancengleichheit"
+      ]
+    },
+    {
+      "uid": "q16",
+      "text": "Das Land Berlin soll die Stärkung der Demokratie fördern – gegen den Rechtsruck und rechtspopulistische Bestrebungen.",
+      "description": "",
+      "category": "Land Berlin",
+      "subcategories": [
+        "Demokratie",
+        "Innenpolitik",
+        "Extremismus"
+      ]
+    },
+    {
+      "uid": "q17",
+      "text": "Jugendliche in Berlin sollten bis zur Vollendung des 18. Lebensjahrs den ÖPNV kostenlos nutzen können.",
+      "description": "",
+      "category": "Land Berlin",
+      "subcategories": [
+        "Mobilität",
+        "Soziales",
+        "Jugend",
+        "Verkehr"
+      ]
+    },
+    {
+      "uid": "q18",
+      "text": "Der Wasserstand des Groß Glienicker Sees soll stabilisiert werden.",
+      "description": "",
+      "category": "Region Gatow Kladow",
+      "subcategories": [
+        "Umwelt",
+        "Natur",
+        "Naherholung"
+      ]
+    },
+    {
+      "uid": "q19",
+      "text": "Die Infrastruktur am Groß Glienicker See soll zeitnah ausgebaut werden (z.B. Toiletten / Umkleiden / Sportangebote).",
+      "description": "",
+      "category": "Region Gatow Kladow",
+      "subcategories": [
+        "Infrastruktur",
+        "Naherholung",
+        "Sport"
+      ]
+    },
+    {
+      "uid": "q20",
+      "text": "Die Infrastruktur am Sportplatz in der Landstadt soll dringend ausgebaut werden. (Toiletten/ Umkleiden)",
+      "description": "",
+      "category": "Region Gatow Kladow",
+      "subcategories": [
+        "Sport",
+        "Infrastruktur"
+      ]
+    },
+    {
+      "uid": "q21",
+      "text": "Die Sportflächen in der Region Gatow Kladow sollen ausgebaut werden.",
+      "description": "",
+      "category": "Region Gatow Kladow",
+      "subcategories": [
+        "Sport",
+        "Infrastruktur"
+      ]
+    },
+    {
+      "uid": "q22",
+      "text": "Die Bustaktung von und nach Kladow, vor allem zu Nachtzeiten und bei Schulschluss, muss verbessert werden.",
+      "description": "",
+      "category": "Region Gatow Kladow",
+      "subcategories": [
+        "Mobilität",
+        "ÖPNV",
+        "Verkehr"
+      ]
+    },
+    {
+      "uid": "q23",
+      "text": "In Kladow sollen mehr Orte zur Begegnung für Jugendliche, auch im Freien, geschaffen werden.",
+      "description": "",
+      "category": "Region Gatow Kladow",
+      "subcategories": [
+        "Jugend",
+        "Soziales",
+        "Infrastruktur"
+      ]
+    },
+    {
+      "uid": "q24",
+      "text": "In Spandau sollen die Verordnungen zur Verwendung von Mehrweggeschirr bei 'To Go - Lieferungen' von Restaurants besser umgesetzt und kontrolliert werden.",
+      "description": "",
+      "category": "Region Gatow Kladow",
+      "subcategories": [
+        "Umwelt",
+        "Nachhaltigkeit",
+        "Gastronomie"
+      ]
+    },
+    {
+      "uid": "q25",
+      "text": "Die Polizeipräsenz in Kladow muss v.a. an Wochenenden und in den Abendstunden erhöht werden.",
+      "description": "",
+      "category": "Region Gatow Kladow",
+      "subcategories": [
+        "Sicherheit",
+        "Innenpolitik"
+      ]
+    },
+    {
+      "uid": "q26",
+      "text": "Illegaler Drogen- und Alkoholkonsum soll in Gatow Kladow stärker kontrolliert und sanktioniert werden.",
+      "description": "",
+      "category": "Region Gatow Kladow",
+      "subcategories": [
+        "Sicherheit",
+        "Gesundheit",
+        "Jugend"
+      ]
+    },
+    {
+      "uid": "q27",
+      "text": "Der Ausbau sicherer Radwege in Gatow Kladow soll priorisiert vorangetrieben werden.",
+      "description": "",
+      "category": "Region Gatow Kladow",
+      "subcategories": [
+        "Mobilität",
+        "Verkehr",
+        "Infrastruktur"
+      ]
+    },
+    {
+      "uid": "q28",
+      "text": "In der Region Gatow Kladow soll mehr bezahlbarer Wohnraum für Auszubildende und Studierende geschaffen werden.",
+      "description": "",
+      "category": "Region Gatow Kladow",
+      "subcategories": [
+        "Wohnen",
+        "Soziales",
+        "Jugend"
+      ]
+    },
+    {
+      "uid": "q29",
+      "text": "Regionale Hilfs- und Präventionsangebote für Kinder und Jugendliche sollen ausgebaut werden.",
+      "description": "",
+      "category": "Region Gatow Kladow",
+      "subcategories": [
+        "Soziales",
+        "Jugend",
+        "Prävention"
+      ]
+    },
+    {
+      "uid": "q30",
+      "text": "Der private Autoverkehr in Gatow Kladow soll zugunsten von ÖPNV und Radverkehr zurückgedrängt werden.",
+      "description": "",
+      "category": "Region Gatow Kladow",
+      "subcategories": [
+        "Mobilität",
+        "Verkehr",
+        "Umwelt",
+        "ÖPNV"
+      ]
+    }
+  ],
+  "parties": [
+    {
+      "uid": "spd",
+      "name": "SPD",
+      "full_name": "Sozialdemokratische Partei Deutschlands",
+      "logo": "./static/img/logo-spd.png",
+      "website": "https://spd-spandau.de/",
+      "responses": [
+        {
+          "question_uid": "q1",
+          "value": "yes",
+          "justification": "Die Ukraine ist von Russland überfallen worden. Die Ukraine ist eine Demokratie, Russland eine Diktatur. Der russische Machthaber hat die freiheitlichen Demokratien zu Feinden erklärt. Das schließt Deutschland ein."
+        },
+        {
+          "question_uid": "q2",
+          "value": "yes",
+          "justification": "Rechtsstaatlichkeit hat vielen Ländern und ihren Einwohnern Sicherheit und Wohlstand gebracht. Sie zu verteidigen liegt in unserem ureigensten Interesse."
+        },
+        {
+          "question_uid": "q3",
+          "value": "yes",
+          "justification": "Die Klimakrise verschärft unsere Emissionen jeden Tag. Das Pariser Klimaschutzabkommen verabredet allerdings nur Ziele, keine konkreten Maßnahmen. Die Frage der Maßnahmen wir also weiterhin Gegenstand der politischen Debatte sein."
+        },
+        {
+          "question_uid": "q4",
+          "value": "yes",
+          "justification": "Hintergrund ist die schwindende Verlässlichkeit der USA."
+        },
+        {
+          "question_uid": "q5",
+          "value": "no",
+          "justification": "Solange die Personalziele der Bundeswehr auf freiwilligem Wege erreicht werden, ist dies nicht nötig."
+        },
+        {
+          "question_uid": "q6",
+          "value": "no",
+          "justification": "Das Führen eines Kraftfahrzeugs beinhaltet das Risiko tödlicher Unfälle. In der Abwägung der verschiedenen berechtigten Interessen ist das begleitete Fahren ein guter Kompromiss."
+        },
+        {
+          "question_uid": "q7",
+          "value": "no",
+          "justification": "Deutschland braucht Zuwanderung um seine Bevölkerungszahl zu halten und weiterhin wirtschaftlich stark zu sein. Zur Realität gehört, dass ein (großer) Teil der Zugewanderten sich hier schnell und problemlos zurechtfindet, die Sprache lernt, einer Arbeit nachgeht. Probleme hingegen macht der Teil der Zugewanderten, der z. B. unsere Lebensgewohnheiten und Werte nicht akzeptieren kann oder will. Daraus resultieren zahlreiche Konflikte und das Potenzial für die Hetze gegen Zuwanderung überhaupt. Daher müssen wir insgesamt mehr in die Integration und das friedliche Zusammenleben investieren. Erste Ansätze dafür sind die schon vorhandenen Migrantenorganisationen, Quartiersmanagement-Gebiete, Stadtteilzentren, Integrationsprogramme von Arbeitsagentur und Jobcenter und vieles mehr. Es bleibt aber eine permanente Aufgabe, die auch kontinuierlich weiterentwickelt und an sich verändernde Umstände angepasst werden muss."
+        },
+        {
+          "question_uid": "q8",
+          "value": "yes",
+          "justification": "Das macht Deutschland allerdings jetzt auch schon. Das Bündnis ist ausschließlich für den Verteidigungsfall gemacht und basiert auf gegenseitiger Unterstützung je nach den eigenen Möglichkeit. Ein großes Land wie Deutschland muss sich im Interesse aller Partner – und das ist auch deren Erwartung – angemessen engagieren."
+        },
+        {
+          "question_uid": "q9",
+          "value": "yes",
+          "justification": "Bereits jetzt haben wir relativ hohe Umweltstandards. Verbesserungsnotwendigkeiten gibt es beispielsweise bei der Energiewende in allen Sektoren, bei der Kreislaufwirtschaft und bei der Wiederherstellung der Natur."
+        },
+        {
+          "question_uid": "q10",
+          "value": "neutral",
+          "justification": "Die Gesetzgebung überhaupt und daher auch das Strafgesetz werden permanent an die sich ändernde Welt angepasst. Da sich Kriminalität und kriminelle Strukturen weiterentwickeln, ist das auch beim Strafrecht und den Sicherheitsbehörden erforderlich."
+        },
+        {
+          "question_uid": "q11",
+          "value": "neutral",
+          "justification": "Laut Wahlprogrammentwurf wollen wir die Handynutzung an Grundschulen verbieten. Hintergrund sind die erwiesenen Schäden, die die um sich greifende massive Nutzung sozialer Netzwerke bzw. digitaler Bildschirmgeräte (Handy, Tablet) verursachen. Dies geht bis zu einer autismusähnlichen Wahrnehmungs- und Verhaltensstörung (digitaler Autismus) sowie eine ausgeprägte Handy-/Socialmediasucht mit Kontrollverlust und Entzugserscheinungen. Aus der Neurophysiologie wissen wir, dass das menschliche Gehirn erst im Alter von ca. 25 Jahren ausgereift ist. Es verändert sich danach zwar durch kontinuierliches Lernen weiter, grundlegende Prozesse sind aber abgeschlossen. Daher ist das erwachsene Gehirn nicht in gleichem Maße anfällig für Schäden wie das junge, sich noch entwickelnde Gehirn. In Teilen unserer Partei wird aus diesen und weiteren Gründen daher auch heute schon sehr offensiv in Richtung eines gänzlichen Socialmediaverbots für Kinder und Jugendliche diskutiert. Es sollte aber bei diesem komplexen Thema zwischen Handy-/Tablet-/Bildschirmnutzung und Socialmedia unterschieden werden."
+        },
+        {
+          "question_uid": "q12",
+          "value": "no",
+          "justification": "Die Evaluation dieses Gesetzes ist noch nicht abgeschlossen. Zurzeit sind keine gravierenden negativen Effekte absehbar. Dennoch bleibt die Evaluation abzuwarten."
+        },
+        {
+          "question_uid": "q13",
+          "value": "neutral",
+          "justification": "Mit der Erhöhung des Renteneintrittsalters auf 67 Jahre wird derzeit gerade eine Erhöhung umgesetzt. Eine weitere Erhöhung ist derzeit nicht zwingend erforderlich. Ob dies zukünftig zu irgendeinem Zeitpunkt notwendig ist, lässt sich derzeit nicht vorhersagen."
+        },
+        {
+          "question_uid": "q14",
+          "value": "yes",
+          "justification": "Angesichts des gesellschaftlichen Trends hin zu autoritären bis demokratiefeindlichen Ansichten spielt politische Bildung eine sehr große Rolle. Wir wollen deshalb an den Schulen diesen Aspekt verstärken und auch die schulische Zusammenarbeit z.B. mit der Landeszentrale für politische Bildung stärken."
+        },
+        {
+          "question_uid": "q15",
+          "value": "yes",
+          "justification": "Die Situation in den Klassen an vielen Schulen zeigt, dass dringender Handlungsbedarf besteht. Wir Sozialdemokrat:innen setzen uns ein für soziale Aufstiegschancen durch Bildung und für Chancengerechtigkeit für alle unabhängig vom Einkommen der Eltern."
+        },
+        {
+          "question_uid": "q16",
+          "value": "yes",
+          "justification": "Siehe Antwort zu Nr. 14. Für das Land Berlin wollen wir ein Landesdemokratiefördergesetz beschließen, damit zivilgesellschaftliche Initiativen und Bündnisse, die aktiv unsere Demokratie und Teilhabe stärken, selbst die Unterstützung erhalten, die sie brauchen, um gut arbeiten zu können."
+        },
+        {
+          "question_uid": "q17",
+          "value": "neutral",
+          "justification": "In Berlin können Schülerinnen und Schüler seit 2019 bis zum Schulabschluss mit dem kostenfreien BVG-Ticket fahren. Damit sind wir den meisten Bundesländern voraus, auch das ist gelebte Teilhabe."
+        },
+        {
+          "question_uid": "q18",
+          "value": "yes",
+          "justification": "Ja, wenn möglich sogar aufgefüllt. Der See dient indirekt als Trinkwasserspeicher, hat schützenswerte Biotope und einen hohen Erholungswert für die Bevölkerung. Dies alles hängt vom Wasserstand im See ab. Die vorliegenden wissenschaftlichen Untersuchungen zeigen, dass dies nur mit einer Wasserüberleitung aus der Havel möglich ist. Deshalb haben wir bereits Gespräche mit den Berliner Wasserbetrieben aufgenommen und befinden uns in fortgeschrittenen Gesprächen, um den Groß Glienicker See zu stabilisieren und zu erhalten."
+        },
+        {
+          "question_uid": "q19",
+          "value": "yes",
+          "justification": "Der Bedarf ist eindeutig vorhanden."
+        },
+        {
+          "question_uid": "q20",
+          "value": "yes",
+          "justification": "Der Bedarf ist vorhanden."
+        },
+        {
+          "question_uid": "q21",
+          "value": "yes",
+          "justification": "Es gibt erhebliche Mehrbedarfe."
+        },
+        {
+          "question_uid": "q22",
+          "value": "yes",
+          "justification": "Das ist unsere generelle Priorität für die ganze Stadt. Dazu gehört aber auch: Mehrbedarfe sieht die BVG gerade für Kladow allerdings bisher nicht."
+        },
+        {
+          "question_uid": "q23",
+          "value": "neutral",
+          "justification": "Im Prinzip ja - Begegnungsorte für Jugendlich im Freien scheinen aber nicht das größere Problem zu sein."
+        },
+        {
+          "question_uid": "q24",
+          "value": "yes",
+          "justification": "Ein wichtiger Beitrag zur Nachhaltigkeit."
+        },
+        {
+          "question_uid": "q25",
+          "value": "neutral",
+          "justification": "Bedingt Ja - Insgesamt muss mehr in die öffentliche Sicherheit investiert werden. Die Frage der sichtbaren Polizeipräsenz in allen Stadtteilen ist ein Teil davon."
+        },
+        {
+          "question_uid": "q26",
+          "value": "neutral",
+          "justification": "Illegaler Alkoholkonsum kann nur Kinder und Jugendliche unter 16 Jahren betreffen. Wenn er auffällt wird er auch verfolgt. Illegaler Drogenkonsum betrifft kriminelle Strukturen des professionellen Handels und wird von der Polizei stadtweit verfolgt. Siehe Nr. 25."
+        },
+        {
+          "question_uid": "q27",
+          "value": "neutral",
+          "justification": "Keine generelle Priorisierung. Grundsätzlich müsste das Land Berlin mehr in Straßen sowie Rad- und Fußwege investieren. Der begrenzte Landeshaushalt lässt dies aber nicht zu. Auch deshalb, weil Tiefbau äußerst teuer und viel Geld verschlingt, ohne dass man an der Oberfläche viel davon sieht."
+        },
+        {
+          "question_uid": "q28",
+          "value": "neutral",
+          "justification": "Dies ist ein generelles Thema in der ganzen Stadt. Es lässt sich nicht auf Kladow einengen, weil auch die Flächen dafür begrenzt zur Verfügung stehen. Wir stehen für mehr bezahlbaren Wohnungsbau durch die städtischen Wohnungsunternehmen, für gezielte Bauvorhaben für Azubi- und Studentenwohnen, für mehr Mieterschutz vor Verdrängung und explodierende Mieten. Wir wollen uns aber gezielt dafür einsetzen, mehr studentisches, bezahlbares Wohnen nach Spandau zu holen."
+        },
+        {
+          "question_uid": "q29",
+          "value": "neutral",
+          "justification": "Präventions- und Hilfsangebote für Kinder und Jugendliche werden von den Bezirken und daher immer bezirksweit organisiert, manche auch eher berlinweit (Sorgentelefon etc.). Das ist effizient und gut erreichbar. Es ist eine Daueraufgabe für jeden Bezirk die Angebote an die festgestellten Bedarfe anzupassen. Dabei ist jeder Bedarf (Familienhilfe, Schuldnerberatung, Drogenberatung etc.) einzeln zu betrachten."
+        },
+        {
+          "question_uid": "q30",
+          "value": "neutral",
+          "justification": "Generell sind die Verkehrsprobleme Berlins und damit auch Kladows nur durch eine Stärkung des ÖPNV zu lösen. Daher muss dessen Ausbau Priorität haben. Dabei dürfen aber Radverkehr und Antriebswende (E-Autos) nicht vernachlässigt werden."
+        }
+      ]
+    },
+    {
+      "uid": "cdu",
+      "name": "CDU",
+      "full_name": "Christlich Demokratische Union Deutschlands",
+      "logo": "./static/img/logo-cdu.svg",
+      "website": "https://www.cdu-spandau.de/",
+      "responses": [
+        {
+          "question_uid": "q1",
+          "value": "yes",
+          "justification": "Die CDU steht fest an der Seite der Ukraine. Die Unterstützung ist nicht nur ein Akt der Solidarität, sondern auch im Interesse unserer eigenen europäischen Sicherheit."
+        },
+        {
+          "question_uid": "q2",
+          "value": "yes",
+          "justification": "Eine regelbasierte internationale Ordnung ist das Fundament für Frieden und Stabilität. Die CDU setzt sich auf allen Ebenen für die Einhaltung des Völkerrechts ein."
+        },
+        {
+          "question_uid": "q3",
+          "value": "neutral",
+          "justification": "Wir bekennen uns klar zu den Zielen des Pariser Klimaabkommens. Das Wort 'bedingungslos' greift jedoch zu kurz, da wir Klimaschutz stets mit wirtschaftlicher Stärke und sozialer Verträglichkeit in Einklang bringen wollen."
+        },
+        {
+          "question_uid": "q4",
+          "value": "no",
+          "justification": "Die transatlantische Partnerschaft und die NATO sind die Grundpfeiler unserer Sicherheit. Wir wollen einen stärkeren europäischen Pfeiler innerhalb der NATO aufbauen, aber keine Abkopplung von den USA."
+        },
+        {
+          "question_uid": "q5",
+          "value": "yes",
+          "justification": "Die CDU spricht sich für ein verpflichtendes Gesellschaftsjahr aus, das auch bei der Bundeswehr absolviert werden kann, um den gesellschaftlichen Zusammenhalt und unsere Verteidigungsfähigkeit zu stärken."
+        },
+        {
+          "question_uid": "q6",
+          "value": "no",
+          "justification": "Das Modell des begleiteten Fahrens ab 17 hat sich bewährt. Eine weitere Absenkung des Alters für den regulären Pkw-Führerschein sehen wir aus Gründen der Verkehrssicherheit kritisch."
+        },
+        {
+          "question_uid": "q7",
+          "value": "yes",
+          "justification": "Wir benötigen mehr Ordnung und Steuerung in der Migrationspolitik. Das bedeutet, irreguläre Migration konsequent zu unterbinden und diejenigen, die kein Bleiberecht haben, konsequent zurückzuführen."
+        },
+        {
+          "question_uid": "q8",
+          "value": "yes",
+          "justification": "Deutschland muss seiner Verantwortung in der Welt gerecht werden und seine Bündnisverpflichtungen innerhalb der NATO verlässlich erfüllen."
+        },
+        {
+          "question_uid": "q9",
+          "value": "neutral",
+          "justification": "Wir setzen beim Umweltschutz primär auf Innovationen, technologischen Fortschritt und Anreize statt auf reine Verbote und starres Ordnungsrecht. Gesetze bilden den Rahmen, dürfen aber die Wirtschaft nicht erdrücken."
+        },
+        {
+          "question_uid": "q10",
+          "value": "yes",
+          "justification": "Sicherheit ist ein Kernanliegen der CDU. Wir stehen für einen starken Rechtsstaat, der Kriminalität konsequent verfolgt und bestraft."
+        },
+        {
+          "question_uid": "q11",
+          "value": "neutral",
+          "justification": "Der Jugendschutz im Internet muss dringend verbessert werden. Ein striktes Verbot ist jedoch in der Praxis kaum umsetzbar. Wir setzen stattdessen auf eine bessere Medienbildung und strengere Vorgaben für die Plattformbetreiber."
+        },
+        {
+          "question_uid": "q12",
+          "value": "yes",
+          "justification": "Die CDU lehnt die Legalisierung von Cannabis ab. Sie birgt erhebliche gesundheitliche Risiken, insbesondere für junge Menschen, und erschwert die Arbeit der Sicherheitsbehörden."
+        },
+        {
+          "question_uid": "q13",
+          "value": "no",
+          "justification": "Eine starre Erhöhung des Renteneintrittsalters lehnen wir ab. Wir möchten stattdessen flexible Übergänge in den Ruhestand fördern und Anreize schaffen, für diejenigen, die freiwillig länger arbeiten möchten."
+        },
+        {
+          "question_uid": "q14",
+          "value": "yes",
+          "justification": "Die Stärkung der politischen Bildung ist essenziell, um junge Menschen für unsere demokratischen Werte zu begeistern und sie gegen extremistische Einflüsse zu wappnen."
+        },
+        {
+          "question_uid": "q15",
+          "value": "yes",
+          "justification": "Bildung ist der Schlüssel für ein selbstbestimmtes Leben. Die CDU Berlin setzt sich massiv für die Sanierung von Schulen, die Gewinnung von Lehrkräften und die Steigerung der Bildungsqualität ein."
+        },
+        {
+          "question_uid": "q16",
+          "value": "yes",
+          "justification": "Die CDU steht fest auf dem Boden der freiheitlich-demokratischen Grundordnung und wendet sich entschieden gegen jede Form von Extremismus, sei es von rechts, von links oder religiös motiviert."
+        },
+        {
+          "question_uid": "q17",
+          "value": "yes",
+          "justification": "Mit dem kostenlosen Schülerticket haben wir in Berlin bereits einen sehr erfolgreichen Weg eingeschlagen, den wir vollumfänglich unterstützen, um die Mobilität junger Menschen zu gewährleisten."
+        },
+        {
+          "question_uid": "q18",
+          "value": "yes",
+          "justification": "Der Erhalt unserer lokalen Natur- und Erholungsräume ist der CDU Spandau ein großes Anliegen. Wir unterstützen Maßnahmen zur Rettung des Sees."
+        },
+        {
+          "question_uid": "q19",
+          "value": "yes",
+          "justification": "Um die Aufenthaltsqualität für die Bürgerinnen und Bürger zu verbessern, ist eine bedarfsgerechte und saubere Infrastruktur an unseren Naherholungsgebieten wichtig."
+        },
+        {
+          "question_uid": "q20",
+          "value": "yes",
+          "justification": "Die Förderung des Breitensports und die Unterstützung unserer Spandauer Vereine durch moderne und funktionale Sportstätten haben für uns hohe Priorität."
+        },
+        {
+          "question_uid": "q21",
+          "value": "yes",
+          "justification": "Mit dem Zuwachs an Einwohnern muss auch die soziale und sportliche Infrastruktur im Spandauer Süden mitwachsen."
+        },
+        {
+          "question_uid": "q22",
+          "value": "yes",
+          "justification": "Eine verlässliche und eng getaktete ÖPNV-Anbindung ist für die Außenbezirke essenziell. Wir setzen uns für eine spürbare Verbesserung der Busverbindungen ein."
+        },
+        {
+          "question_uid": "q23",
+          "value": "yes",
+          "justification": "Jugendliche brauchen sichere und attraktive Freiräume. Wir unterstützen die Schaffung solcher Orte, sofern sie im Einklang mit der Nachbarschaft stehen."
+        },
+        {
+          "question_uid": "q24",
+          "value": "neutral",
+          "justification": "Müllvermeidung ist wichtig. Wir möchten jedoch unsere lokale Gastronomie, die ohnehin vor großen Herausforderungen steht, nicht mit unverhältnismäßigen bürokratischen Kontrollen überlasten, sondern setzen auf Aufklärung und praktikable Lösungen."
+        },
+        {
+          "question_uid": "q25",
+          "value": "yes",
+          "justification": "Das Sicherheitsgefühl der Bürgerinnen und Bürger muss gestärkt werden. Die CDU Spandau fordert eine sichtbare und ansprechbare Polizei vor Ort."
+        },
+        {
+          "question_uid": "q26",
+          "value": "yes",
+          "justification": "Gerade im Hinblick auf den Jugendschutz und die Vermeidung von Vandalismus müssen bestehende Regeln konsequent durchgesetzt werden."
+        },
+        {
+          "question_uid": "q27",
+          "value": "yes",
+          "justification": "Wir wollen den Radverkehr sicherer machen. Dies muss jedoch mit Augenmaß geschehen und darf nicht einseitig zulasten anderer Verkehrsteilnehmer gehen."
+        },
+        {
+          "question_uid": "q28",
+          "value": "yes",
+          "justification": "Wir brauchen Wohnraum für alle Generationen und Lebenslagen. Die Schaffung von bezahlbarem Wohnraum für junge Menschen ist ein wichtiges Ziel der CDU."
+        },
+        {
+          "question_uid": "q29",
+          "value": "yes",
+          "justification": "Prävention und frühzeitige Hilfsangebote sind der beste Weg, um soziale Probleme gar nicht erst entstehen zu lassen. Hierfür setzen wir uns im Bezirk stark ein."
+        },
+        {
+          "question_uid": "q30",
+          "value": "no",
+          "justification": "Die CDU steht für ein Miteinander der Verkehrsmittel, nicht für ein Gegeneinander. Gerade in Randgebieten wie Gatow und Kladow sind viele Menschen auf das Auto angewiesen. Wir wollen den ÖPNV attraktiver machen, statt das Auto ideologisch zu bekämpfen."
+        }
+      ]
+    },
+    {
+      "uid": "gruene",
+      "name": "Grüne",
+      "full_name": "Bündnis 90/Die Grünen",
+      "logo": "./static/img/logo-gruene.svg",
+      "website": "https://gruene-spandau.de/",
+      "responses": [
+        {
+          "question_uid": "q1",
+          "value": "yes",
+          "justification": "Friedensförderung und Solidarität mit einem vom Krieg bedrohten Land; humanitäre Hilfe ist ein Grundwert."
+        },
+        {
+          "question_uid": "q2",
+          "value": "yes",
+          "justification": "Rechtsstaatlichkeit und Schutz von Menschenrechten erfordern ein starkes Völkerrecht."
+        },
+        {
+          "question_uid": "q3",
+          "value": "yes",
+          "justification": "Klimaschutz ist Kernaufgabe; das Pariser Abkommen bietet den internationalen Rahmen."
+        },
+        {
+          "question_uid": "q4",
+          "value": "yes",
+          "justification": "Strategische Autonomie stärkt europäische Handlungsfähigkeit und Friedenssicherung"
+        },
+        {
+          "question_uid": "q5",
+          "value": "no",
+          "justification": "Die Grünen setzen auf Freiwilligkeit, geschlechtergerechte Bundeswehr und zivile Alternativen."
+        },
+        {
+          "question_uid": "q6",
+          "value": "no",
+          "justification": "Verkehrssicherheit und Aspekte der persönlichen Reife stehen im Vordergrund, stattdessen bessere ÖPNV-Anbindung für Jugendliche."
+        },
+        {
+          "question_uid": "q7",
+          "value": "no",
+          "justification": "Offene, humane Migrationspolitik, Integration und Fachkräftebedarf erfordern keine Verschärfung."
+        },
+        {
+          "question_uid": "q8",
+          "value": "neutral",
+          "justification": "Fokus liegt auf zivilen Friedensmissionen, Abrüstung und einer ausgewogenen Sicherheitsstrategie."
+        },
+        {
+          "question_uid": "q9",
+          "value": "yes",
+          "justification": "Rechtsrahmen schafft Verbindlichkeit und schützt Natur und Klima langfristig."
+        },
+        {
+          "question_uid": "q10",
+          "value": "no",
+          "justification": "Prävention und soziale Ursachen bekämpfen stehen im Vordergrund"
+        },
+        {
+          "question_uid": "q11",
+          "value": "no",
+          "justification": "Statt Verbot: Aufklärung, Medienkompetenz und altersgerechte Nutzungsbedingungen."
+        },
+        {
+          "question_uid": "q12",
+          "value": "no",
+          "justification": "Legalisierung reduziert Strafjustiz-Belastung und ermöglicht regulierten, sicheren Konsum."
+        },
+        {
+          "question_uid": "q13",
+          "value": "yes",
+          "justification": "Demografischer Wandel erfordert flexible, generationengerechte Rentenmodelle."
+        },
+        {
+          "question_uid": "q14",
+          "value": "yes",
+          "justification": "Demokratiebildung stärkt mündige Bürger*innen und gesellschaftlichen Zusammenhalt."
+        },
+        {
+          "question_uid": "q15",
+          "value": "yes",
+          "justification": "Investitionen in Schulen und Förderprogramme reduzieren soziale Ungleichheit."
+        },
+        {
+          "question_uid": "q16",
+          "value": "yes",
+          "justification": "Demokratieförderung und Zivilgesellschaft sind zentrale Schutzmechanismen."
+        },
+        {
+          "question_uid": "q17",
+          "value": "yes",
+          "justification": "Mobilität für junge Menschen erhöht Teilhabe, reduziert Autoabhängigkeit und CO₂-Emissionen."
+        },
+        {
+          "question_uid": "q18",
+          "value": "no",
+          "justification": "Gewässerschutz und ökologische Balance sind zwar wichtige Naturschutzaufgaben. Allerdings würde das Wasser woanders fehlen. Wir sind nicht für Einzellösungen."
+        },
+        {
+          "question_uid": "q19",
+          "value": "yes",
+          "justification": "Barrierefreie Freizeitanlagen fördern Gesundheit und sozialen Austausch."
+        },
+        {
+          "question_uid": "q20",
+          "value": "yes",
+          "justification": "Sportförderung und Inklusion benötigen zeitgemäße Einrichtungen."
+        },
+        {
+          "question_uid": "q21",
+          "value": "yes",
+          "justification": "Mehr Raum für Bewegung stärkt Gesundheit und Gemeinschaft."
+        },
+        {
+          "question_uid": "q22",
+          "value": "yes",
+          "justification": "Gute ÖPNV-Anbindung erhöht Sicherheit und reduziert Autoverkehr."
+        },
+        {
+          "question_uid": "q23",
+          "value": "yes",
+          "justification": "Freiräume fördern soziale Teilhabe und Prävention von Gewalt."
+        },
+        {
+          "question_uid": "q24",
+          "value": "yes",
+          "justification": "Reduktion von Einweg-Plastik ist ein klarer Schritt in Richtung Klimaschutz und Ressourcenschutz."
+        },
+        {
+          "question_uid": "q25",
+          "value": "no",
+          "justification": "Statt erhöhter Präsenz setzt die grüne Politik auf Prävention, Aufklärung und soziale Infrastruktur."
+        },
+        {
+          "question_uid": "q26",
+          "value": "no",
+          "justification": "Fokus liegt auf Schadensbegrenzung, Prävention und Therapie, nicht auf reiner Strafverfolgung."
+        },
+        {
+          "question_uid": "q27",
+          "value": "yes",
+          "justification": "Radverkehr reduziert Emissionen, stärkt Gesundheit und Verkehrssicherheit."
+        },
+        {
+          "question_uid": "q28",
+          "value": "yes",
+          "justification": "Wohnraum-Nachfrage muss sozial gerecht gedeckt werden, um Ausgrenzung zu verhindern."
+        },
+        {
+          "question_uid": "q29",
+          "value": "yes",
+          "justification": "Frühe Unterstützung stärkt Resilienz und verhindert soziale Probleme."
+        },
+        {
+          "question_uid": "q30",
+          "value": "yes",
+          "justification": "Verkehrswende ist zentral für Klimaschutz und lebenswerte Stadtquartiere."
+        }
+      ]
+    },
+    {
+      "uid": "fdp",
+      "name": "FDP",
+      "full_name": "Freie Demokratische Partei",
+      "logo": "./static/img/logo-fdp.png",
+      "website": "https://www.fdp-spandau.de/",
+      "responses": []
+    },
+    {
+      "uid": "linke",
+      "name": "Linke",
+      "full_name": "Die Linke",
+      "logo": "./static/img/logo-linke.png",
+      "website": "https://www.die-linke-spandau.de/",
+      "responses": [
+        {
+          "question_uid": "q1",
+          "value": "no",
+          "justification": "Militarische Unterstützung hat den Krieg und das Leid nicht beendet. Wir unterstützen diplomatische Initiativen, die Russland und die Ukraine an den Verhandlungstisch bringen. Ziel muss ein Waffenstillstand und ein gerechter Frieden sein. Humanitäre Unterstützung fordern wir ausdrücklich."
+        },
+        {
+          "question_uid": "q2",
+          "value": "yes",
+          "justification": "Das Völkerrecht wurde auf Grund der deutschen Verbrechen im zweiten Weltkrieg geschaffen. Gerade in Zeiten in denen das Völkerrecht immer wieder mit Füßen getreten wird, müssen wir es verteidigen - besonders wenn es um Verstöße von Ländern geht, mit denen Deutschland enge diplomatische oder wirtschaftliche Beziehungen pflegt, wie die USA oder Israel."
+        },
+        {
+          "question_uid": "q3",
+          "value": "yes",
+          "justification": "Der Kampf gegen den Klimawandel ist Voraussetzung für ein sicheres und gutes Leben für die kommenden Generationen. Uns ist wichtig, dass Klimaschutz dabei Hand in Hand mit sozialer Gerechtigkeit geht und vor allem die Konzerne und Über-Reichen für die Transformation zur Kasse gebeten werden."
+        },
+        {
+          "question_uid": "q4",
+          "value": "yes",
+          "justification": "Deutschland und die EU schauen schon zu lange dabei zu, wie die USA ihre wirtschaftlichen Interessen durch militärische Macht durchsetzen. Dabei setzen sie sich über das Völkerrecht hinweg - nicht erst seit Donald Trump. Um das glaubhaft zu kritisieren, müssen wir wirtschaftlich unabhängiger werden. Militärische Unabhängigkeit darf aber nicht mit stärkerer Militarisierung in Deutschland einhergehen, sondern muss über die Förderung von Friedensprojekten und Kooperationen geschehen."
+        },
+        {
+          "question_uid": "q5",
+          "value": "no",
+          "justification": "Ein Zwangsdienst an der Waffe schränkt junge Menschen in ihrer Freiheit ein. Niemand sollte dazu gezwungen werden, eine Waffe in die Hand zu nehmen. Wir setzen uns stattdessen für eine Politik des Friedens, der Deeskalation und Abrüstung ein."
+        },
+        {
+          "question_uid": "q6",
+          "value": "neutral",
+          "justification": "Ein Führerschein kann gerade in ländlichen Regionen Teilhabe ermöglichen. Gleichzeitig sollten aber besonders dort auch der ÖPNV ausgebaut werden. Ein Führerschein ab 16 sollte das nicht ersetzen."
+        },
+        {
+          "question_uid": "q7",
+          "value": "no",
+          "justification": "Deutschland ist und war schon immer ein Einwanderungsland. Menschen mit Migrationsgeschichte gehören zu unserer Gesellschaft und leisten einen wichtigen Beitrag für ihr Funktionieren, wirtschaftlich, kulturell und als Freund:innen. Mit der Debatte um Migration wird der Fokus weggeschoben von den wirklich wichtigen Themen in unserem Land. Weniger Migration senkt keine Mieten, sichert keine Arbeitsplätze, repariert nicht unsere marode Infrastruktur und macht den Wocheneinkauf nicht bezahlbarer."
+        },
+        {
+          "question_uid": "q8",
+          "value": "no",
+          "justification": "Wir sehen die NATO als reines Militärbündnis, das nicht zu friedlichen Lösungen der vielen Krisen auf der Welt beiträgt. Wir möchten die Auflösung der NATO und die Einsetzung eines echten Sicherheitsbündnisses, das auf Kooperation aufbaut."
+        },
+        {
+          "question_uid": "q9",
+          "value": "yes",
+          "justification": "Die letzten Jahre haben gezeigt, dass unternehmerische Verantwortung und Freiwilligkeit nicht ausreichen, um die Klimakrise zu bekämpfen. Neue Gesetze für mehr Nachhaltigkeit müssen dabei immer den sozialen Aspekt betrachten und dürfen nicht zu Lasten der Arbeiter:innen gehen."
+        },
+        {
+          "question_uid": "q10",
+          "value": "no",
+          "justification": "Strafen sind in der Regel kein gutes Mittel zur Prävention von Kriminalität. Wir setzen stattdessen auf Prävention durch die Bekämpfung von Armut, bessere gesellschaftliche Teilhabe, feministische Politik und bessere Bildung."
+        },
+        {
+          "question_uid": "q11",
+          "value": "no",
+          "justification": "Pauschale Verbote für Kinder und Jugendliche sind keine Lösung, denn auch sie haben ein Recht auf digitale Teilhabe. Beim absolut notwendigen Schutz von Jugendlichen im Internet müssen die großen Digitalkonzerne stärker in die Verantwortung genommen werden. Sie müssen besser mit Meldungen umgehen und Fehlverhalten konsequenter verfolgen."
+        },
+        {
+          "question_uid": "q12",
+          "value": "no",
+          "justification": "Die Kriminalisierung von Cannabis-Konsum lehnen wir ab. Stattdessen sollte das bestehende Gesetz weiter geöffnet werden, um den Schwarzmarkt endlich zu reduzieren."
+        },
+        {
+          "question_uid": "q13",
+          "value": "no",
+          "justification": "Die Vorstellung, dass man mit 70 Jahren in Rente gehen kann, ist vielleicht für manche Berufspolitiker:innen realistisch. Die hart arbeitenden Menschen, die unsere Gesellschaft am Laufen halten, können aber nicht immer länger arbeiten. Wir möchten, dass die Menschen mit 65, bzw. mit 60 nach 40 Beitragsjahren in Rente gehen können. Dafür sollen alle in eine gemeinsame Rentenkasse einzahlen."
+        },
+        {
+          "question_uid": "q14",
+          "value": "yes",
+          "justification": "Eine echte Demokratie lebt von Beteiligung und Teilhabe der Bürger:innen. Diese muss an den Schulen beginnen, deshalb muss politische Bildung stärker im Fokus stehen. Gleichzeitig müssen junge Menschen aber auch besser in demokratische Prozesse eingebunden werden, bspw. über ein Jugendparlament oder durch Bürgerräte."
+        },
+        {
+          "question_uid": "q15",
+          "value": "yes",
+          "justification": "Wer reiche Eltern hat, macht in Deutschland weit häufiger Abitur und ein Studium als Kinder aus Arbeiterfamilien. Gleiche Bildungschancen sind gleiche Lebenschancen für alle. Wir setzen uns deshalb für massive Investitionen in die Bildung und die Förderung von Gemeinschaftsschulen ein, in denen Kinder und Jugendliche unabhängig von ihrer sozialen Herkunft zusammen lernen."
+        },
+        {
+          "question_uid": "q16",
+          "value": "yes",
+          "justification": "Die Menschen in Berlin sind zu Recht enttäuscht von der Demokratie. Zu oft wurden über ihre Köpfe hinweg intransparente Entscheidungen entgegen ihrer Interessen getroffen. Wir brauchen echte Beteiligungsformate, in denen die Menschen in den Berliner Bezirken auch wirklich Einfluss nehmen können auf die Entscheidungen in ihren Kiezen."
+        },
+        {
+          "question_uid": "q17",
+          "value": "yes",
+          "justification": "Mobilität bedeutet Teilhabe. Ein kostenloser ÖPNV ermöglicht diese unabhängig von der sozialen Herkunft. Das ist gerade für Kinder und Jugendliche unabdingbar."
+        },
+        {
+          "question_uid": "q18",
+          "value": "yes",
+          "justification": "Der Wasserstand soll stabilisiert werden. Wichtig ist, dass nicht einfach Wasser aus der Havel zugeführt wird, da auch die Havel belastet ist und selbst Probleme mit sinkendem Wasserstand hat. Stattdessen sollen nachhaltige Lösungen geprüft werden wie Renaturierung, bessere Wasserspeicherung."
+        },
+        {
+          "question_uid": "q19",
+          "value": "yes",
+          "justification": "Die Infrastruktur am See soll verbessert werden insbesondere Toiletten, barrierefreie Zugänge und Angebote für Erholung und Sport. Gleichzeitig muss der Natur- und Landschaftsschutz berücksichtigt werden, da es sich um sensible Gebiete handelt. Auch die Erreichbarkeit sollte verbessert werden, zum Beispiel durch bessere Busverbindungen oder flexible Angebote."
+        },
+        {
+          "question_uid": "q20",
+          "value": "neutral",
+          "justification": "Der Sportplatz gehört zur Schule und sollte im Rahmen der schulischen Nutzung verbessert werden, zum Beispiel durch bessere Ausstattung wie Umkleiden oder Duschen. Eine größere Erweiterung darüber hinaus ist kritisch zu betrachten, da Flächen begrenzt sind und teilweise naturnah genutzt werden. Entwicklung sollte innerhalb bestehender Strukturen erfolgen."
+        },
+        {
+          "question_uid": "q21",
+          "value": "yes",
+          "justification": "Sportangebote sollen verbessert werden, vor allem durch Sanierung und bessere Nutzung bestehender Anlagen. Gleichzeitig ist wichtig, zusätzliche Flächenversiegelung zu vermeiden und naturnahe Bereiche zu schützen. Sport und Bewegung sollen möglich sein, ohne die Umwelt unnötig zu belasten."
+        },
+        {
+          "question_uid": "q22",
+          "value": "yes",
+          "justification": "Der öffentliche Nahverkehr muss verbessert werden. Die Busse sind oft unzuverlässig, fallen aus oder kommen verspätet an. Das führt im Alltag zu Stress und Unsicherheit. Ein zentrales Problem ist die unzureichende Taktung der Busse. Besonders zum Schulanfang am Morgen und zum Schulschluss am Nachmittag sind die Busse überfüllt. Viele Schülerinnen und Schüler sind darauf angewiesen, und die vorhandenen Verbindungen reichen nicht aus. Das betrifft zum Beispiel die Linien 134, 135, 237, und X34. Auch in den Abend- und Nachtstunden, besonders am Wochenende, gibt es große Lücken. Jugendliche, die unterwegs sind, müssen die Möglichkeit haben, selbstständig und sicher nach Hause zu kommen."
+        },
+        {
+          "question_uid": "q23",
+          "value": "yes",
+          "justification": "In Gatow-Kladow gibt es zu wenige Orte, an denen sich Jugendliche frei treffen können. Es fehlen offene Treffpunkte, Freizeitangebote und Räume für selbstbestimmte Nutzung. Jugendliche sollen ihre Räume eigenständig nutzen können, mit so wenigen Einschränkungen wie möglich, solange Natur, Umwelt und das Zusammenleben im Ort respektiert werden. Wichtig sind auch grundlegende Angebote wie Toiletten und sichere Aufenthaltsmöglichkeiten."
+        },
+        {
+          "question_uid": "q24",
+          "value": "yes",
+          "justification": "Einwegverpackungen sind im Alltag weiterhin weit verbreitet. Besonders im To-Go-Bereich und bei Lieferdiensten entsteht viel Müll. Mehrwegangebote sollen stärker gefördert und konsequenter umgesetzt werden. Gleichzeitig müssen praktikable Lösungen geschaffen werden, damit Menschen und Betriebe diese Angebote im Alltag nutzen können."
+        },
+        {
+          "question_uid": "q25",
+          "value": "no",
+          "justification": "Sicherheit ist wichtig, aber eine verstärkte Polizeipräsenz allein reicht nicht aus. Ergänzend dazu braucht es soziale Arbeit, Streetworker:innen und präventive Angebote. Ziel ist eine Balance zwischen Sicherheit, Unterstützung und Vertrauen."
+        },
+        {
+          "question_uid": "q26",
+          "value": "no",
+          "justification": "Drogenhandel, insbesondere im Umfeld von Schulen, muss konsequent bekämpft werden. Gleichzeitig sollte der Umgang mit Konsum differenziert betrachtet werden. Neben Kontrolle braucht es vor allem Prävention, Aufklärung und Beratung. Wichtig ist ein ausgewogener Ansatz, der unterstützt, statt pauschal zu verurteilen."
+        },
+        {
+          "question_uid": "q27",
+          "value": "yes",
+          "justification": "Radwege sind oft unsicher, zu schmal oder in schlechtem Zustand. Sie müssen ausgebaut und saniert werden. Wichtig sind sichere Wege, klare Verkehrsführung und regelmäßige Pflege. Zusätzlich braucht es ausreichend Abstellmöglichkeiten, auch für E-Bikes und Familienräder."
+        },
+        {
+          "question_uid": "q28",
+          "value": "yes",
+          "justification": "Es gibt zu wenig bezahlbaren Wohnraum für junge Menschen, Auszubildende und Studierende. Viele möchten selbstständig leben, haben aber keine Möglichkeit dazu. Deshalb braucht es mehr Angebote wie WGs, gemeinschaftliches Wohnen und bezahlbare Wohnungen. Ziel ist es, jungen Menschen ein selbstbestimmtes Leben unabhängig von der finanziellen Situation der Eltern zu ermöglichen."
+        },
+        {
+          "question_uid": "q29",
+          "value": "yes",
+          "justification": "Präventionsarbeit für Kinder und Jugendliche muss deutlich ausgebaut werden, besonders auf regionaler Ebene wie in Gatow-Kladow. Zentrale Angebote für ganz Berlin reichen nicht aus, da sie oft schwer erreichbar sind. Prävention soll früh beginnen und kontinuierlich stattfinden. Sie umfasst Aufklärung, Unterstützung im Alltag und vertrauensvolle Ansprechpersonen vor Ort. Probleme entstehen nicht nur im öffentlichen Raum, sondern auch im privaten Umfeld oder über digitale Wege."
+        },
+        {
+          "question_uid": "q30",
+          "value": "yes",
+          "justification": "Menschen sollen selbst entscheiden können, wie sie sich fortbewegen. Ziel ist es, den Autoverkehr zu reduzieren, indem bessere Alternativen geschaffen werden. Ein gut funktionierender öffentlicher Nahverkehr ist entscheidend. Wenn Busse zuverlässig, pünktlich und häufiger fahren, werden viele Menschen freiwillig umsteigen. Derzeit führen Verspätungen und Ausfälle zu Frust und machen das Auto oft zur einfacheren Option. Ein zentrales Problem ist, dass Busse im gleichen Stau stehen wie Autos. Deshalb braucht es eigene Busspuren, bessere Taktung und stabile Verbindungen. Besonders zwischen Kladow, Spandau und der Berliner Innenstadt. Auch der Radverkehr muss gestärkt werden. Sichere Radwege, gute Infrastruktur und ausreichend Abstellmöglichkeiten sind notwendig. Zusätzlich ist die Mitnahme von Fahrrädern im öffentlichen Verkehr wichtig."
+        }
+      ]
+    },
+    {
+      "uid": "afd",
+      "name": "AfD",
+      "full_name": "Alternative für Deutschland",
+      "logo": "./static/img/logo-afd.png",
+      "website": "https://www.afd.de",
+      "responses": [
+        {
+          "question_uid": "q1",
+          "value": "neutral",
+          "justification": "Die militärische Unterstützung ist – ganz bewusst – in den entscheidenden ersten Kriegsmonaten ausgeblieben. Selbst die USA haben die UKR nur so unterstützt, dass RUS keine schnellen Erfolge erzielen kann. Von einer militärisch wirkmächtigen Unterstützung kann folgerichtig nicht die Rede sein. Auf der strategischen Ebene war der Krieg für die UKR also schwerlich zu gewinnen. Es sind, je nach Zählweise und Quelle, rund 1 Millionen Menschen getötet, oder verwundet worden. Kriegsziele wurden seitens der sogenannten Unterstützer nicht erreicht. Stattdessen verbluten die schönen und freundlichen Völker. Eine derart zögerliche Unterstützung schafft vor allen Dingen Leid, Tod und weiteres Verderben. Frieden muss das Ziel sein. Ein solches Ziel wird selten (es gibt Ausnahmen) durch Waffen erreicht."
+        },
+        {
+          "question_uid": "q2",
+          "value": "yes",
+          "justification": "In der aktuellen Weltlage schreiten wir auf eine Duellsituation zu, in welcher sich in der Schlussphase zwei Mächte gegenüberstehen werden. Die USA agieren nach dem Modell des politischen Realismus (H. Morgenthau) und andere Länder offensichtlich auch. Dabei geht es um Machtpolitik mit dem Ziel der (Vor-) herrschaft! Rüstungskontrollverträge wurden aufgekündigt, das Völkerrecht (wo gibt es noch Kriegserklärungen?) tritt in den Hintergrund und Militärs führen Politik mit anderen Mitteln. Dabei werden bereits grundsätzliche Richtlinien des Humanitären Völkerrechts missachtet. Wer allerdings ohne militärische Option und Stärke im 'theatre' überleben will, kann mit kompromissloser Völkerrechtsverteidigung 'einpacken'. Ob das weltweite Agieren von verdeckt und offen operierenden Kräften ohne Kompattantenstatus (auch von westlichen Staaten geduldet) zukünftig eine neue Herausforderung für das 'Völkerrecht' sein wird, kann angenommen werden."
+        },
+        {
+          "question_uid": "q3",
+          "value": "no",
+          "justification": "Die Klimapolitik hat uns in die schwerste Staatskrise seit 1945 geführt. Explodierende Energiepreise, bevormundende Klimaprediger, massive Verschwendung von Finanzmittel und schlussendlich der Niedergang der Industrie haben Deutschland abgehängt."
+        },
+        {
+          "question_uid": "q4",
+          "value": "yes",
+          "justification": "Zunächst ist die EU weder Verfassungsstaat noch legitimer Bundesstaat. Die Interoperabilität europäischer Streitkräfte ist gleichwohl ein wichtiges Ziel. Hierzu gibt es militärische Standardisierungsabkommen und gemeinsame Übungen. Die sogenannten NATO-Standards sind gleichwohl die Grundlage für derartige Harmonisierungen. Deutschland muss sich wirtschaftlich unabhängiger machen. Die europäischen Staaten ebenso. Ziel ist die Steigerung der wirtschaftlichen und militärischen Durchhaltefähigkeit Deutschlands und der europäischen Partnerstaaten."
+        },
+        {
+          "question_uid": "q5",
+          "value": "yes",
+          "justification": "Selbstverständlich. Sie war Grundlage des modernen Verfassungsstaats Bundesrepublik Deutschland. Wobei die Wehrpflicht nicht abgeschafft wurde, wie man aus der Frage ableiten könnte."
+        },
+        {
+          "question_uid": "q6",
+          "value": "yes",
+          "justification": "Ja, mit viel intensiverer Fahrausbildung als bislang. Gleichwohl muss ein erfahrener Führerscheininhaber Begleiter sein."
+        },
+        {
+          "question_uid": "q7",
+          "value": "yes",
+          "justification": "Für qualifizierte Einwanderer gibt es hohe Hürden. Diese müssen reduziert werden. Für Migrantenströme (ab 2015) ist eine sofortige Migrationswende herbeizuführen. Migranten haben das Land zu verlassen, wenn deren Verbleib in Deutschland illegal ist oder Fluchtgründe weggefallen sind."
+        },
+        {
+          "question_uid": "q8",
+          "value": "yes",
+          "justification": "Wir bekennen wir uns zur NATO und zur Bundeswehr. Ist Art 5 aber ausreichend?"
+        },
+        {
+          "question_uid": "q9",
+          "value": "no",
+          "justification": ""
+        },
+        {
+          "question_uid": "q10",
+          "value": "no",
+          "justification": ""
+        },
+        {
+          "question_uid": "q11",
+          "value": "no",
+          "justification": ""
+        },
+        {
+          "question_uid": "q12",
+          "value": "yes",
+          "justification": ""
+        },
+        {
+          "question_uid": "q13",
+          "value": "no",
+          "justification": ""
+        },
+        {
+          "question_uid": "q14",
+          "value": "no",
+          "justification": "Politische Bildung ist die Vermittlung von politischen und staatsrechtlichen Theorien. Sie ist nicht Mittel für Regierenden, um die Opposition zu bekämpfen. Die Bundeszentrale für politische Bildung ist ein herausragendes Negativbeispiel. Es geht nicht um mehr Stunden 'Politische Bildung', sondern um Fairness."
+        },
+        {
+          "question_uid": "q15",
+          "value": "no",
+          "justification": ""
+        },
+        {
+          "question_uid": "q16",
+          "value": "no",
+          "justification": "Genau das ist politische Manipulation und würde nur der Ausschaltung der Demokratie dienen. Verfassungsfeinde im Gewand der Demokratie sind eher nicht wünschenswert. Aufgrund der oftmals linksradikalen Grundausrichtung linker Politiker darf von einem eher totalitären Ansatz ausgegangen werden."
+        },
+        {
+          "question_uid": "q17",
+          "value": "no",
+          "justification": ""
+        },
+        {
+          "question_uid": "q18",
+          "value": "yes",
+          "justification": "Wenn die Maßnahmen darauf abzielen, den Grundwasserspiegel zu stützen. Andere Lösungen sind kritisch zu sehen."
+        },
+        {
+          "question_uid": "q19",
+          "value": "yes",
+          "justification": ""
+        },
+        {
+          "question_uid": "q20",
+          "value": "yes",
+          "justification": ""
+        },
+        {
+          "question_uid": "q21",
+          "value": "yes",
+          "justification": ""
+        },
+        {
+          "question_uid": "q22",
+          "value": "yes",
+          "justification": ""
+        },
+        {
+          "question_uid": "q23",
+          "value": "no",
+          "justification": ""
+        },
+        {
+          "question_uid": "q24",
+          "value": "no",
+          "justification": ""
+        },
+        {
+          "question_uid": "q25",
+          "value": "no",
+          "justification": ""
+        },
+        {
+          "question_uid": "q26",
+          "value": "neutral",
+          "justification": ""
+        },
+        {
+          "question_uid": "q27",
+          "value": "yes",
+          "justification": ""
+        },
+        {
+          "question_uid": "q28",
+          "value": "no",
+          "justification": ""
+        },
+        {
+          "question_uid": "q29",
+          "value": "no",
+          "justification": ""
+        },
+        {
+          "question_uid": "q30",
+          "value": "no",
+          "justification": ""
+        }
+      ]
+    },
+    {
+      "uid": "bsw",
+      "name": "BSW",
+      "full_name": "Bündnis Sahra Wagenknecht",
+      "website": "https://bsw.berlin/",
+      "logo": "./static/img/logo-bsw.svg",
+      "responses": [
+        {
+          "question_uid": "q1",
+          "value": "no",
+          "justification": "Wir sprechen uns vehement gegen Waffenlieferungen an die Ukraine aus, da sie den Krieg und das Leid, die nur mit diplomatischen Mitteln beendet werden können, nur verlängern. Auch Zahlungen anderer Art an die Ukraine sehen wir aufgrund der dort massiv vorherrschenden Korruption kritisch und sprechen uns darum im humanitären Bereich nur für Sachmittel aus."
+        },
+        {
+          "question_uid": "q2",
+          "value": "yes",
+          "justification": "Das Völkerrecht als Grundlage internationaler Ordnung muss gestärkt und konsequent eingehalten werden. Es hat für alle gleichermaßen zu gelten."
+        },
+        {
+          "question_uid": "q3",
+          "value": "neutral",
+          "justification": "Klimaschutz ist wichtig, darf aber soziale Gerechtigkeit und wirtschaftliche Stabilität nicht gefährden."
+        },
+        {
+          "question_uid": "q4",
+          "value": "yes",
+          "justification": "Die EU und Deutschland müssen eigenständiger werden, anstatt sich US-amerikanischen Interessen zu beugen und von diesen abhängig zu sein."
+        },
+        {
+          "question_uid": "q5",
+          "value": "no",
+          "justification": "Wir lehnen eine Wiedereinführung der Wehrpflicht entschieden ab. Sie ist nicht zeitgemäß, stattdessen brauchen wir eine defensive Sicherheitsstrategie mit Fokus auf Diplomatie und Deeskalation. Die Jugend darf nicht in Kriege geschickt werden, sondern braucht echte Zukunftsperspektiven."
+        },
+        {
+          "question_uid": "q6",
+          "value": "neutral",
+          "justification": "Mehr Mobilität für Jugendliche ist sinnvoll, aber Sicherheitsrisiken müssen sorgsam geprüft werden"
+        },
+        {
+          "question_uid": "q7",
+          "value": "yes",
+          "justification": "Migration ist grundsätzlich eine Bereicherung, zugleich sind aber klare Regeln nötig, um Integration zu ermöglichen und soziale Systeme zu sichern. Dabei handelt das BSW mit Augenmaß und lehnt Diffamierungen und hetzerische Stimmungsmache ab."
+        },
+        {
+          "question_uid": "q8",
+          "value": "no",
+          "justification": "Deutschland sollte nicht militärisch aufrüsten, sondern auf Entspannungspolitik setzen."
+        },
+        {
+          "question_uid": "q9",
+          "value": "yes",
+          "justification": "Umweltstandards sind nötig, müssen aber sozial verträglich umgesetzt werden."
+        },
+        {
+          "question_uid": "q10",
+          "value": "neutral",
+          "justification": "Effektive Strafverfolgung ist wichtig, aber Prävention und soziale Maßnahmen müssen Vorrang haben."
+        },
+        {
+          "question_uid": "q11",
+          "value": "neutral",
+          "justification": "Grundsätzlich setzen wir uns für eine Einschränkung der Social Media-Nutzung für Kinder und Jugendliche unter 16 Jahren ein (Schutz von Kindern und Jugendlichen vor psychischen Schäden, Suchtprävention), allerdings muss die Umsetzbarkeit eines Verbots sorgfältig geprüft werden. Eine Klarnamen- und Identitätsoffenlegungspflicht darf nicht durch die Hintertür eingeführt werden. Darum sollen Einschränkungen oder ein Verbot durch die Eltern umgesetzt werden."
+        },
+        {
+          "question_uid": "q12",
+          "value": "no",
+          "justification": "Die Legalisierung sollte beibehalten werden, da sie den Schwarzmarkt eindämmt und bessere Kontrolle und Jugenschutz ermöglicht."
+        },
+        {
+          "question_uid": "q13",
+          "value": "no",
+          "justification": "Das Renteneintrittsalter darf nicht weiter angehoben werden. Wir fordern stattdessen eine bessere Finanzierung durch gerechtere Verteilung."
+        },
+        {
+          "question_uid": "q14",
+          "value": "yes",
+          "justification": "Politische Bildung ist dringend notwendig und muss ausgeweitet werden. Ziel muss allerdings sein, Kinder und Jugendliche zu kritischen Denkern zu erziehen, anstatt ihnen vorgefertigte Positionen vorzusetzen."
+        },
+        {
+          "question_uid": "q15",
+          "value": "yes",
+          "justification": "Bildung unabhängig von der Herkunft und dem Geldbeutel der Eltern ist Schlüssel für Chancengleichheit und muss besser finanziert werden."
+        },
+        {
+          "question_uid": "q16",
+          "value": "yes",
+          "justification": "Demokratie muss aktiv verteidigt werden. Dies gelingt allerdings durch Aufklärung und mehr soziale Gerechtigkeit weit besser als in Form von Denkverboten und 'Brandmauern', die rechte Kräfte letztlich eher stärken als sie zu schwächen."
+        },
+        {
+          "question_uid": "q17",
+          "value": "yes",
+          "justification": "Kostenloser ÖPNV für Jugendliche fördert Teilhabe und entlastet Familien"
+        },
+        {
+          "question_uid": "q18",
+          "value": "yes",
+          "justification": "Stabiler Wasserstand schützt Natur und Erholungswert in der Region."
+        },
+        {
+          "question_uid": "q19",
+          "value": "yes",
+          "justification": "Bessere Infrastruktur erhöht Sicherheit und Lebensqualität am See."
+        },
+        {
+          "question_uid": "q20",
+          "value": "yes",
+          "justification": "Sportanlagen müssen funktional und nutzbar sein, gerade für Jugendliche."
+        },
+        {
+          "question_uid": "q21",
+          "value": "yes",
+          "justification": "Mehr Sportflächen fördern Gesundheit und soziale Integration."
+        },
+        {
+          "question_uid": "q22",
+          "value": "yes",
+          "justification": "Bessere Busverbindungen sind entscheidend für Mobilität und Bildungschancen."
+        },
+        {
+          "question_uid": "q23",
+          "value": "yes",
+          "justification": "Treffpunkte stärken Gemeinschaft und beugen sozialer Isolation vor."
+        },
+        {
+          "question_uid": "q24",
+          "value": "yes",
+          "justification": "Mehrwegpflicht muss konsequent umgesetzt werden, um Müll zu reduzieren."
+        },
+        {
+          "question_uid": "q25",
+          "value": "neutral",
+          "justification": "Sicherheit ist wichtig, aber Prävention und soziale Angebote sind ebenso entscheidend wie Polizeipräsenz"
+        },
+        {
+          "question_uid": "q26",
+          "value": "neutral",
+          "justification": "Kontrolle ist nötig, aber Prävention und Aufklärung sollen im Fokus stehen."
+        },
+        {
+          "question_uid": "q27",
+          "value": "yes",
+          "justification": "Der Ausbau sicherer Radwege ist wichtig, muss aber so erfolgen, dass insbesondere in engen und stark befahrenen Straßen der Verkehrsfluss für den Autoverkehr nicht unverhältnismäßig eingeschränkt wird."
+        },
+        {
+          "question_uid": "q28",
+          "value": "yes",
+          "justification": "Bezahlbarer Wohnraum ist essenziell für junge Menschen in Ausbildung."
+        },
+        {
+          "question_uid": "q29",
+          "value": "yes",
+          "justification": "Frühzeitige Unterstützung verhindert langfristige soziale Probleme."
+        },
+        {
+          "question_uid": "q30",
+          "value": "neutral",
+          "justification": "Einschränkungen für Autofahrer müssen verhältnismäßig sein."
+        }
+      ]
+    },
+    {
+      "uid": "tierschutzpartei",
+      "name": "Tierschutzpartei",
+      "full_name": "PARTEI MENSCH KLIMA TIERSCHUTZ",
+      "logo": "./static/img/logo-tierschutzpartei.svg",
+      "website": "https://www.tierschutzpartei.de/partei/struktur/landesverbaende/berlin/",
+      "responses": [
+        {
+          "question_uid": "q1",
+          "value": "neutral",
+          "justification": "Wir sind dagegen, Menschen, Tiere und Natur zum Werkzeug zu machen. Militärische Unterstützung sehen wir deshalb kritisch. Wichtig ist uns vor allem humanitäre Hilfe."
+        },
+        {
+          "question_uid": "q2",
+          "value": "yes",
+          "justification": "Das Völkerrecht hat schon zu Zeiten des Kalten Kriegs gezeigt, dass es als neutrale Instanz zwischen verfeindeten Ländern fungieren kann. Wir halten die Verteidigung und Durchsetzung von Völkerrecht für entscheidend, um Konflikte zu lösen."
+        },
+        {
+          "question_uid": "q3",
+          "value": "yes",
+          "justification": "Nachhaltigkeit und Umweltschutz sind Kernelemente unserer Partei. Allerdings betrachten wir die Klimakrise nur als einen Teilaspekt der massiven Natur- und Biodiversitätskrise. Mit dem Pariser Abkommen wurde auch Biodiversität besonders hervorgehoben. Darauf gehen aber viele Maßnahmen nicht ein. Der Artenschutz darf nicht weiterhin am Rande stehen, während weiter Landwirtschaftsbetriebe verschwinden, Moore und Wälder gerodet werden und unsere Meere weiterhin geplündert werden."
+        },
+        {
+          "question_uid": "q4",
+          "value": "yes",
+          "justification": "Eine weitere Militarisierung Europas stehen wir sehr kritisch gegenüber. Allerdings ist es wichtig für den Frieden, sich von den USA unabhängig zu machen. Wir kritisieren die US-Politik seit Jahrzehnten. Eine Grundvoraussetzung für die Loslösung ist es, wirtschaftlich unabhängiger zu werden."
+        },
+        {
+          "question_uid": "q5",
+          "value": "no",
+          "justification": "Wir sind gegen einen Zwang an der Waffe. Stattdessen setzten wir auf ein Freiwilliges soziales Jahr (FSJ) oder ein Freiwilliges ökologisches Jahr (FÖJ) nach dem Schulabschluss. Zum Schutz der Umwelt, für mehr Fürsorge, für Hilfe in der Not. Das schafft eine Gesellschaft, in der sich Menschen umeinander kümmern."
+        },
+        {
+          "question_uid": "q6",
+          "value": "no",
+          "justification": "Eine solche Entscheidung muss gut abgewogen sein. Es gibt keinen Notfall, der jetzt eine Absenkung des Führerschein-Alters begründet. Eine höhere Gefährdung von Jugendlichen nehmen wir mit dieser Maßnahme hin. Gerade im ländlichen Raum, wo diese Forderung am stärksten ist, muss der öffentliche Personennahverkehr deutlich besser ausgebaut werden."
+        },
+        {
+          "question_uid": "q7",
+          "value": "no",
+          "justification": "In unserer globalisierten Welt sind wir auf Migration angewiesen. Ohne Zuwanderung bricht unser Sozialsystem zusammen. Außerdem gilt das Recht auf Asyl. Wir müssen Menschen, die vor Not, Krieg und Verfolgung fliehen, schützen. Integration ist keine Einbahnstraße und betrifft alle Menschen."
+        },
+        {
+          "question_uid": "q8",
+          "value": "no",
+          "justification": "Die Nato ist ein Militärbündnis, das auch schon in der Vergangenheit völkerrechtswidrig Angriffskriege geführt hat. Eine Aufrüstung würde bedeuten, dass weiter Geld in Rüstung und Militär fließt. Wir würden gerne zivile Konfliktlösungen deutlich gestärkt sehen. Deswegen sind wir für die Auflösung der Nato und die Gründung eines internationalen Friedensbündnisses, an dem alle Nationen teilhaben können."
+        },
+        {
+          "question_uid": "q9",
+          "value": "yes",
+          "justification": "Eine entschiedene Umwelt- und Tierschutzpolitik erfordert klare und verbindliche gesetzliche Regelungen, die über freiwillige Maßnahmen hinausgehen."
+        },
+        {
+          "question_uid": "q10",
+          "value": "no",
+          "justification": "Wir lehnen eine Verschärfung des Strafrechts ab. Stattdessen sollten wir in Prävention und soziale Maßnahmen investieren."
+        },
+        {
+          "question_uid": "q11",
+          "value": "no",
+          "justification": "Ein pauschales Verbot lehnen wir ab. Stattdessen sollten Medienkompetenz, klare altersgerechte Schutzmaßnahmen und die Verantwortung der Plattformen stärker in den Fokus rücken."
+        },
+        {
+          "question_uid": "q12",
+          "value": "no",
+          "justification": "Die Legalisierung von Cannabis ist ein erster wichtiger Schritt. Wir unterstützen ihn. Eine Rücknahme widerspricht den Zielen von Entkriminalisierung und geregeltem Konsum."
+        },
+        {
+          "question_uid": "q13",
+          "value": "no",
+          "justification": "Eine Erhöhung des Renteneintrittsalters bedeutet für viele eine Verlängerung körperlicher und psychischer Belastung. Wir setzen uns für ein gerechteres, solidarisches Rentensystem ein, in das alle einzahlen."
+        },
+        {
+          "question_uid": "q14",
+          "value": "yes",
+          "justification": "Eine kritische, faktenbasierte politische Bildung ist essenziell für eine funktionierende Demokratie. Politische Bildung ist der Kern davon. Sie muss deshalb unabhängig und kritisch sein und nicht vor der Regierung zurückschrecken."
+        },
+        {
+          "question_uid": "q15",
+          "value": "yes",
+          "justification": "Bildung ist ein Menschenrecht. Jedes Kind muss gleiche Chancen erhalten, unabhängig von seiner sozialen Herkunft. Dazu brauchen wir eine gerechte Finanzierung von Schulen und Förderprogrammen."
+        },
+        {
+          "question_uid": "q16",
+          "value": "yes",
+          "justification": "Eine starke Zivilgesellschaft und gut unterstützte Projekte gegen Menschenfeindlichkeit sind entscheidend für eine lebendige Demokratie."
+        },
+        {
+          "question_uid": "q17",
+          "value": "yes",
+          "justification": "Ein kostenloses Ticket für Kinder und Jugendliche stärkt ihre Mobilität, Teilhabe und Selbstständigkeit. Es trägt zur Verkehrswende bei und sorgt für soziale Gerechtigkeit."
+        },
+        {
+          "question_uid": "q18",
+          "value": "no",
+          "justification": "Der Groß Glienicker See ist ein wertvolles Biotop. Die Zuführung von Havelwasser wäre ein massiver Eingriff in sein Ökosystem und würde bestehende Biotope gefährden. Eine langfristige Lösung müsste darauf setzen, den Wasserhaushalt in der Region zu verbessern, beispielsweise durch Renaturierung von Mooren und Auffangen von Regenwasser. Das schützt auch langfristig die Trinkwasserversorgung."
+        },
+        {
+          "question_uid": "q19",
+          "value": "yes",
+          "justification": "Infrastruktur am See und an anderen Orten sollte so gestaltet sein, dass alle Menschen sie nutzen können. Dazu gehören barrierefreie Zugänge und sanitäre Anlagen. Gleichzeitig muss der Natur- und Gewässerschutz gewahrt bleiben."
+        },
+        {
+          "question_uid": "q20",
+          "value": "neutral",
+          "justification": "Sportmöglichkeiten für Jugendliche sind wichtig. Allerdings muss der Sportplatz nicht zwingend erweitert werden. Wichtiger ist, dass er gut gepflegt und für verschiedene Nutzungsarten geeignet ist. Zusätzliche Flächenversiegelung sollte vermieden werden."
+        },
+        {
+          "question_uid": "q21",
+          "value": "neutral",
+          "justification": "Mehr Platz für Bewegung ist grundsätzlich gut. Allerdings sollte dabei auf die Versiegelung von Flächen geachtet werden. Bestehende Anlagen sollten besser genutzt und saniert werden."
+        },
+        {
+          "question_uid": "q22",
+          "value": "yes",
+          "justification": "Der öffentliche Nahverkehr muss dringend ausgebaut werden, auch in Randgebieten wie Kladow. Ein zuverlässiger und häufiger Takt sowie eine gute Anbindung sind für die Lebensqualität und die Verkehrswende unverzichtbar."
+        },
+        {
+          "question_uid": "q23",
+          "value": "yes",
+          "justification": "Jugendliche brauchen Orte, an denen sie sich frei und selbstbestimmt treffen können, ohne kommerziellen Zwang. Das fördert soziales Miteinander und Entwicklung."
+        },
+        {
+          "question_uid": "q24",
+          "value": "yes",
+          "justification": "Einwegverpackungen sind eine enorme Belastung für die Umwelt. Es braucht mehr Mehrwegangebote, Anreize und politischen Druck, um diesen Wandel zu beschleunigen."
+        },
+        {
+          "question_uid": "q25",
+          "value": "no",
+          "justification": "Mehr Polizei ist nicht automatisch die Lösung. Wichtiger ist es, präventiv zu arbeiten, Vertrauen aufzubauen und Konfliktursachen anzugehen. Dafür braucht es soziale Arbeit und Unterstützung vor Ort."
+        },
+        {
+          "question_uid": "q26",
+          "value": "no",
+          "justification": "Repression allein bekämpft nicht die Ursachen. Es braucht Prävention, Aufklärung und Unterstützung. Kriminalisierung verschärft die Situation für Betroffene, ohne das Problem zu lösen."
+        },
+        {
+          "question_uid": "q27",
+          "value": "yes",
+          "justification": "Radwege sind oft in schlechtem Zustand oder nicht vorhanden. Ein massiver Ausbau ist notwendig, um den Radverkehr als sicheres und attraktives Verkehrsmittel zu etablieren."
+        },
+        {
+          "question_uid": "q28",
+          "value": "yes",
+          "justification": "Bezahlbarer Wohnraum ist knapp, besonders für junge Menschen. Mehr Wohnraum für Studierende, Azubis und junge Erwachsene muss geschaffen werden. Wohnen ist ein Grundrecht."
+        },
+        {
+          "question_uid": "q29",
+          "value": "yes",
+          "justification": "Präventionsarbeit muss regional und erreichbar sein. Kinder und Jugendliche brauchen niedrigschwellige Unterstützung in ihrer Nähe. Zentrale Angebote allein reichen nicht."
+        },
+        {
+          "question_uid": "q30",
+          "value": "yes",
+          "justification": "Die Verkehrswende ist dringend nötig. Der öffentliche Nahverkehr muss deutlich besser werden, damit Menschen freiwillig das Auto stehen lassen. Dazu gehören Zuverlässigkeit, häufigere Takte und gute Verbindungen."
+        }
+      ]
+    }
+  ]
+}

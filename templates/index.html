@@ -1,0 +1,217 @@
+{% extends "base.html" %}
+
+{% block title %}Startseite - Kladomat{% endblock %}
+
+{% block nav_home %}active{% endblock %}
+
+{% block content %}
+<!-- Hero Section -->
+<section class="hero-section mb-4">
+    <div class="hero-card bg-primary fade-in">
+        <div class="card-body">
+            <div class="container">
+                <div class="row align-items-center py-5">
+                    <div class="col-lg-4 text-center mb-4 mb-lg-0">
+                        <div style="background: #ffffff; padding: 50px 40px; border-radius: 24px;">
+                            <img src="./static/img/LOGO_STZ_W-blau.png" alt="Stadtteilzentrum Kladow Logo"
+                                class="img-fluid" style="max-width: 100%;">
+                        </div>
+                    </div>
+                    <div class="col-lg-8">
+                        <h1 class="display-4 fw-bold text-white mb-3">
+                            <i class="bi bi-check2-square me-2"></i>
+                            Kladomat
+                        </h1>
+                        <p class="lead text-white mb-4 opacity-90">
+                            Finde heraus, welche Partei am besten zu deinen Überzeugungen passt. Nimm Stellung zu
+                            politischen Thesen und vergleiche deine Positionen mit denen der Parteien.
+                        </p>
+                        <a href="wahlcheck.html" class="btn btn-light btn-lg">
+                            <i class="bi bi-play-fill me-2"></i>
+                            Jetzt starten
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- About Section -->
+<section class="py-5 bg-light">
+    <div class="container">
+        <div class="row justify-content-center">
+            <div class="col-lg-10">
+                <div class="text-center mb-4">
+                    <h2 class="h1 fw-semibold mb-3">Wahlorientierung von Kladower Jugendlichen für Kladower Jugendliche
+                    </h2>
+                </div>
+                <p class="mb-4">
+                    Du weißt noch nicht, wen du im September wählen sollst? Hier erfährst du, welche Partei zu dir
+                    passt! Beziehe Stellung zu den 30 Thesen, die von Jugendlichen in Gatow/Kladow erarbeitet wurden und
+                    erfahre, wie die Parteien der Spandauer Bezirksverordnetenversammlung (BVV) dazu stehen.
+                </p>
+                <p class="mb-4">
+                    Der KLADOMAT ist Ergebnis eines Jugendprojektes des Stadtteilzentrums Kladow. Aus einer Umfrage
+                    unter 300 Kladower und Gatower Jugendlichen entstanden 30 Thesen zu den Themen, die die Jugendlichen
+                    der Region bewegen. Zu diesen Thesen haben die Parteien Stellung bezogen, so dass Jugendliche und
+                    vor allem Erstwähler eine Wahlorientierung erhalten können. Unterstützt wurde das Projekt von den
+                    Politik-Leistungskursen des Hans-Carossa-Gymnasiums und dem Fachbereich IT aus dem Rotkreuz-Institut Berufsbildungswerk in Berlin Kladow.
+                </p>
+                <p class="mb-0">
+                    Angefragt wurden die Parteien CDU, SPD, Grüne, Linke, FDP, AfD und Tierschutzpartei. Bis auf die FDP haben alle
+                    Parteien geantwortet.
+                </p>
+
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Steps -->
+<section class="py-5">
+    <div class="container">
+        <div class="text-center mb-5">
+            <h2 class="h1 fw-semibold mb-3">Wie funktioniert's?</h2>
+            <p class="lead text-muted">In drei einfachen Schritten zu deiner Wahlentscheidung</p>
+        </div>
+        <div class="row g-4">
+            <div class="col-md-4">
+                <div class="card card-tile h-100 card-lift">
+                    <div class="card-body text-center p-4">
+                        <div class="feature-icon-circle bg-primary bg-opacity-10 mx-auto mb-3">
+                            <i class="bi bi-list-check text-on-accent"></i>
+                        </div>
+                        <h3 class="h5 mb-2">1. Fragen beantworten</h3>
+                        <p class="text-muted mb-0">Beantworte politische Fragen zu verschiedenen Themen</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card card-tile h-100 card-lift">
+                    <div class="card-body text-center p-4">
+                        <div class="feature-icon-circle bg-primary bg-opacity-10 mx-auto mb-3">
+                            <i class="bi bi-bar-chart text-on-accent"></i>
+                        </div>
+                        <h3 class="h5 mb-2">2. Übereinstimmung prüfen</h3>
+                        <p class="text-muted mb-0">Vergleiche deine Antworten mit den Parteipositionen</p>
+                        <a href="berechnung.html" class="btn btn-sm btn-outline-primary mt-3">
+                            <i class="bi bi-calculator me-1"></i>Berechnungsmethode
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card card-tile h-100 card-lift">
+                    <div class="card-body text-center p-4">
+                        <div class="feature-icon-circle bg-primary bg-opacity-10 mx-auto mb-3">
+                            <i class="bi bi-trophy text-on-accent"></i>
+                        </div>
+                        <h3 class="h5 mb-2">3. Ergebnis erhalten</h3>
+                        <p class="text-muted mb-0">Erhalte eine Übersicht über deine Übereinstimmungen</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Advantages -->
+<section class="py-5">
+    <div class="container">
+        <div class="text-center mb-5">
+            <h2 class="h1 fw-semibold mb-3">Unsere Vorteile</h2>
+            <p class="lead text-muted">Warum unsere Plattform nutzen?</p>
+        </div>
+        <div class="row g-4">
+            <div class="col-md-6 col-lg-3">
+                <div class="card card-tile h-100">
+                    <div class="card-body text-center p-4">
+                        <div class="feature-icon-circle bg-success bg-opacity-10 mx-auto mb-3">
+                            <i class="bi bi-shield-check text-success"></i>
+                        </div>
+                        <h3 class="h6 mb-2">Neutral & Objektiv</h3>
+                        <p class="text-muted small mb-0">Unabhängige Darstellung aller Positionen</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-6 col-lg-3">
+                <div class="card card-tile h-100">
+                    <div class="card-body text-center p-4">
+                        <div class="feature-icon-circle bg-info bg-opacity-10 mx-auto mb-3">
+                            <i class="bi bi-speedometer text-info"></i>
+                        </div>
+                        <h3 class="h6 mb-2">Schnell & Einfach</h3>
+                        <p class="text-muted small mb-0">In wenigen Minuten zur Auswertung</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-6 col-lg-3">
+                <div class="card card-tile h-100">
+                    <div class="card-body text-center p-4">
+                        <div class="feature-icon-circle bg-warning bg-opacity-10 mx-auto mb-3">
+                            <i class="bi bi-star text-warning"></i>
+                        </div>
+                        <h3 class="h6 mb-2">Gewichtung möglich</h3>
+                        <p class="text-muted small mb-0">Markiere wichtige Fragen doppelt</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-6 col-lg-3">
+                <div class="card card-tile h-100">
+                    <div class="card-body text-center p-4">
+                        <div class="feature-icon-circle bg-danger bg-opacity-10 mx-auto mb-3">
+                            <i class="bi bi-eye-slash text-danger"></i>
+                        </div>
+                        <h3 class="h6 mb-2">100% Anonym</h3>
+                        <p class="text-muted small mb-0">Keine Datenerhebung oder Tracking</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- CTA -->
+<section class="cta-section py-5">
+    <div class="hero-card bg-primary text-center fade-in">
+        <div class="card-body py-5">
+            <div class="container">
+                <div class="row justify-content-center">
+                    <div class="col-lg-8">
+                        <h2 class="h2 text-white fw-bold mb-3">Bereit für deinen Wahlcheck?</h2>
+                        <p class="lead text-white opacity-90 mb-4">Starte jetzt und finde heraus, welche Partei zu dir
+                            passt!</p>
+                        <a href="wahlcheck.html" class="btn btn-light btn-lg">
+                            <i class="bi bi-arrow-right-circle me-2"></i>
+                            Zum Wahlcheck
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Credits -->
+<section class="py-5">
+    <div class="container">
+        <div class="row align-items-center justify-content-center g-4">
+            <div class="col-md-4 text-center">
+                <img src="./static/img/Doppellogo_02.jpg" alt="Rotkreuz Institut - Deutsches Rotes Kreuz"
+                    class="img-fluid" style="max-width: 100%; max-height: 100px; object-fit: contain;">
+            </div>
+            <div class="col-md-4 text-center">
+                <img src="./static/img/Logo_BerlinerSTZ.png" alt="Berliner Stadtteilzentren" class="img-fluid"
+                    style="max-width: 100%; max-height: 100px; object-fit: contain;">
+            </div>
+            <div class="col-md-4 text-center">
+                <img src="./static/img/Senatsverwaltung lang.png"
+                    alt="Senatsverwaltung für Arbeit, Soziales, Gleichstellung, Integration, Vielfalt und Antidiskriminierung - Berlin"
+                    class="img-fluid" style="max-width: 100%; max-height: 100px; object-fit: contain;">
+            </div>
+        </div>
+    </div>
+</section>
+
+{% endblock %}

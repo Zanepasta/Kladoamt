@@ -1,0 +1,540 @@
+{% extends "base.html" %}
+
+{% block title %}Berechnungsmethode - Kladomat{% endblock %}
+
+{% block extra_css %}
+<style>
+  /* ── Berechnung-spezifische Stile ── */
+  .calc-step {
+    display: flex;
+    gap: 1.25rem;
+    align-items: flex-start;
+  }
+  .calc-step-number {
+    flex-shrink: 0;
+    width: 2.5rem;
+    height: 2.5rem;
+    border-radius: 50%;
+    background: var(--accent-primary);
+    color: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 700;
+    font-size: 1rem;
+    margin-top: 0.1rem;
+  }
+  .calc-step-body {
+    flex: 1;
+    min-width: 0;
+  }
+  .calc-step + .calc-step {
+    margin-top: 2rem;
+    padding-top: 2rem;
+    border-top: 1px solid var(--border-color);
+  }
+
+  /* Formel-Box */
+  .formula-box {
+    background: var(--card-alt-bg);
+    border: 1px solid var(--border-color-medium);
+    border-left: 4px solid var(--accent-primary);
+    border-radius: var(--radius-md);
+    padding: 0.875rem 1.25rem;
+    font-family: monospace;
+    font-size: 0.95rem;
+    line-height: 1.6;
+    color: var(--text-primary);
+  }
+
+  /* Antwort-Kästchen */
+  .answer-chip {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.35rem;
+    padding: 0.2rem 0.7rem;
+    border-radius: 2rem;
+    font-weight: 600;
+    font-size: 0.8rem;
+    letter-spacing: 0.01em;
+    white-space: nowrap;
+  }
+  .answer-chip.ja   { background: rgba(25,135,84,.12); color: #0d6e42; border: 1px solid rgba(25,135,84,.25); }
+  .answer-chip.neutral { background: rgba(108,117,125,.10); color: #4a525a; border: 1px solid rgba(108,117,125,.22); }
+  .answer-chip.nein { background: rgba(220,53,69,.10); color: #b02a37; border: 1px solid rgba(220,53,69,.22); }
+
+  /* Ergebnis-Zeile in Beispieltabellen */
+  .example-table td, .example-table th {
+    padding: 0.55rem 0.75rem;
+    vertical-align: middle;
+    font-size: 0.875rem;
+  }
+  .example-table thead th {
+    background: var(--card-alt-bg);
+    font-weight: 600;
+    border-bottom: 2px solid var(--border-color-medium);
+  }
+
+  /* Ergebnis-Banner */
+  .result-banner {
+    border-radius: var(--radius-md);
+    padding: 0.875rem 1.25rem;
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    font-size: 0.9rem;
+    flex-wrap: wrap;
+  }
+  .result-banner .result-pct {
+    font-size: 1.5rem;
+    font-weight: 700;
+    line-height: 1;
+  }
+  .result-banner.good   { background: rgba(25,135,84,.10);  border: 1px solid rgba(25,135,84,.28); }
+  .result-banner.medium { background: rgba(184,128,0,.10);  border: 1px solid rgba(184,128,0,.28); }
+
+  /* Gewichtungs-Badge */
+  .weight-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.25rem;
+    background: rgba(184,128,0,.13);
+    border: 1px solid rgba(184,128,0,.35);
+    color: #7a5500;
+    border-radius: 2rem;
+    padding: 0.1rem 0.55rem;
+    font-size: 0.75rem;
+    font-weight: 600;
+  }
+
+  /* Zusammenfassungs-Kacheln */
+  .summary-tile {
+    border-radius: var(--radius-md);
+    padding: 1.25rem;
+    height: 100%;
+  }
+  .summary-tile .tile-icon {
+    width: 2.75rem;
+    height: 2.75rem;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.25rem;
+    margin-bottom: 0.75rem;
+  }
+
+  @media (max-width: 575.98px) {
+    .calc-step { flex-direction: column; gap: 0.6rem; }
+    .calc-step-number { width: 2rem; height: 2rem; font-size: 0.875rem; }
+    .example-table td, .example-table th { font-size: 0.8rem; padding: 0.45rem 0.5rem; }
+    .formula-box { font-size: 0.85rem; }
+    .result-banner .result-pct { font-size: 1.25rem; }
+  }
+</style>
+{% endblock %}
+
+{% block content %}
+
+<!-- Hero -->
+<section class="hero-section mb-5">
+  <div class="hero-card bg-primary fade-in">
+    <div class="card-body py-5">
+      <div class="container">
+        <div class="text-center">
+          <h1 class="display-5 fw-bold text-white mb-3">
+            <i class="bi bi-calculator me-2"></i>Berechnungsmethode
+          </h1>
+          <p class="lead text-white opacity-90 mb-0">
+            So ermitteln wir deine Übereinstimmung mit den Parteien
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="pb-5">
+  <div class="container">
+    <div class="row justify-content-center">
+      <div class="col-lg-9 col-xl-8">
+
+        <!-- Übersicht -->
+        <div class="card card-tile mb-4">
+          <div class="card-body p-4">
+            <h2 class="h4 fw-semibold mb-3">
+              <i class="bi bi-info-circle-fill text-primary me-2"></i>Wie funktioniert es?
+            </h2>
+            <p class="mb-0 text-secondary">
+              Jede Antwort erhält einen <strong>Punktwert</strong>. Die Differenz zwischen deiner Antwort und der Position der Partei bestimmt, wie nah ihr euch seid. So werden nicht nur exakte Übereinstimmungen, sondern auch <strong>ähnliche Positionen</strong> belohnt.
+            </p>
+          </div>
+        </div>
+
+        <!-- Punktesystem -->
+        <div class="card card-tile mb-4">
+          <div class="card-body p-4">
+            <h2 class="h4 fw-semibold mb-4">
+              <i class="bi bi-123 text-primary me-2"></i>Punktwerte der Antworten
+            </h2>
+            <div class="row g-3 text-center">
+              <div class="col-4">
+                <div class="p-3 rounded-3" style="background:rgba(25,135,84,.08); border:1px solid rgba(25,135,84,.2);">
+                  <div class="fs-2 fw-bold" style="color:#0d6e42;">+2</div>
+                  <span class="answer-chip ja mt-1"><i class="bi bi-check-lg"></i>Ja</span>
+                </div>
+              </div>
+              <div class="col-4">
+                <div class="p-3 rounded-3" style="background:rgba(108,117,125,.07); border:1px solid rgba(108,117,125,.2);">
+                  <div class="fs-2 fw-bold text-muted">0</div>
+                  <span class="answer-chip neutral mt-1"><i class="bi bi-dash"></i>Neutral</span>
+                </div>
+              </div>
+              <div class="col-4">
+                <div class="p-3 rounded-3" style="background:rgba(220,53,69,.07); border:1px solid rgba(220,53,69,.2);">
+                  <div class="fs-2 fw-bold" style="color:#b02a37;">−2</div>
+                  <span class="answer-chip nein mt-1"><i class="bi bi-x-lg"></i>Nein</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Berechnungsschritte -->
+        <div class="card card-tile mb-4">
+          <div class="card-body p-4">
+            <h2 class="h4 fw-semibold mb-4">
+              <i class="bi bi-list-ol text-primary me-2"></i>Berechnungsschritte
+            </h2>
+
+            <!-- Schritt 1 -->
+            <div class="calc-step">
+              <div class="calc-step-number">1</div>
+              <div class="calc-step-body">
+                <h3 class="h5 fw-semibold mb-2">Differenz berechnen</h3>
+                <p class="text-secondary mb-3">Der Betrag der Differenz zwischen deinem Punktwert und dem der Partei gibt an, wie weit ihr auseinanderliegt.</p>
+                <div class="formula-box mb-3">
+                  Differenz = |Dein Punktwert − Punktwert der Partei|
+                </div>
+                <div class="table-responsive">
+                  <table class="table table-bordered example-table mb-0">
+                    <thead>
+                      <tr>
+                        <th>Du</th>
+                        <th>Partei</th>
+                        <th>Rechnung</th>
+                        <th>Differenz</th>
+                      </tr>
+                    </thead>
+                    <tbody>
+                      <tr>
+                        <td><span class="answer-chip ja"><i class="bi bi-check-lg"></i>Ja</span></td>
+                        <td><span class="answer-chip ja"><i class="bi bi-check-lg"></i>Ja</span></td>
+                        <td class="text-muted">|+2 − (+2)|</td>
+                        <td><strong class="text-success">0</strong> <span class="text-muted small">– exakt</span></td>
+                      </tr>
+                      <tr>
+                        <td><span class="answer-chip ja"><i class="bi bi-check-lg"></i>Ja</span></td>
+                        <td><span class="answer-chip neutral"><i class="bi bi-dash"></i>Neutral</span></td>
+                        <td class="text-muted">|+2 − 0|</td>
+                        <td><strong>2</strong></td>
+                      </tr>
+                      <tr>
+                        <td><span class="answer-chip neutral"><i class="bi bi-dash"></i>Neutral</span></td>
+                        <td><span class="answer-chip nein"><i class="bi bi-x-lg"></i>Nein</span></td>
+                        <td class="text-muted">|0 − (−2)|</td>
+                        <td><strong>2</strong></td>
+                      </tr>
+                      <tr>
+                        <td><span class="answer-chip ja"><i class="bi bi-check-lg"></i>Ja</span></td>
+                        <td><span class="answer-chip nein"><i class="bi bi-x-lg"></i>Nein</span></td>
+                        <td class="text-muted">|+2 − (−2)|</td>
+                        <td><strong class="text-danger">4</strong> <span class="text-muted small">– max.</span></td>
+                      </tr>
+                    </tbody>
+                  </table>
+                </div>
+              </div>
+            </div>
+
+            <!-- Schritt 2 -->
+            <div class="calc-step">
+              <div class="calc-step-number">2</div>
+              <div class="calc-step-body">
+                <h3 class="h5 fw-semibold mb-2">Basispunkte ermitteln</h3>
+                <p class="text-secondary mb-3">Je kleiner die Differenz, desto mehr Basispunkte. Die maximale Differenz beträgt immer <strong>4</strong> (Ja vs. Nein: |+2 − (−2)| = 4).</p>
+                <div class="formula-box mb-3">
+                  Basispunkte = 4 − Differenz
+                </div>
+                <div class="row g-2">
+                  <div class="col-4 text-center">
+                    <div class="p-3 rounded-3" style="background:rgba(25,135,84,.08); border:1px solid rgba(25,135,84,.2);">
+                      <div class="fw-bold" style="color:#0d6e42; font-size:1.4rem;">4</div>
+                      <div class="small text-muted">Differenz 0</div>
+                      <div class="small fw-semibold" style="color:#0d6e42;">Exakt</div>
+                    </div>
+                  </div>
+                  <div class="col-4 text-center">
+                    <div class="p-3 rounded-3" style="background:rgba(184,128,0,.08); border:1px solid rgba(184,128,0,.25);">
+                      <div class="fw-bold" style="color:#7a5500; font-size:1.4rem;">2</div>
+                      <div class="small text-muted">Differenz 2</div>
+                      <div class="small fw-semibold" style="color:#7a5500;">Teilweise</div>
+                    </div>
+                  </div>
+                  <div class="col-4 text-center">
+                    <div class="p-3 rounded-3" style="background:rgba(220,53,69,.07); border:1px solid rgba(220,53,69,.2);">
+                      <div class="fw-bold" style="color:#b02a37; font-size:1.4rem;">0</div>
+                      <div class="small text-muted">Differenz 4</div>
+                      <div class="small fw-semibold" style="color:#b02a37;">Gegenteil</div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Schritt 3 -->
+            <div class="calc-step">
+              <div class="calc-step-number">3</div>
+              <div class="calc-step-body">
+                <h3 class="h5 fw-semibold mb-2">Gewichtung anwenden</h3>
+                <p class="text-secondary mb-3">Als <span class="weight-badge"><i class="bi bi-star-fill"></i>Wichtig</span> markierte Fragen zählen doppelt – sowohl bei den erzielten als auch bei den maximal möglichen Punkten.</p>
+                <div class="formula-box">
+                  Gewichtete Punkte = Basispunkte × Gewichtung<br>
+                  <span class="text-muted">(normal = ×1 &nbsp;|&nbsp; wichtig = ×2)</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Schritt 4 -->
+            <div class="calc-step">
+              <div class="calc-step-number">4</div>
+              <div class="calc-step-body">
+                <h3 class="h5 fw-semibold mb-2">Übereinstimmung in Prozent</h3>
+                <p class="text-secondary mb-3">Alle gewichteten Punkte werden summiert und durch die maximal erreichbaren Punkte geteilt.</p>
+                <div class="formula-box mb-3">
+                  Übereinstimmung&nbsp;(%) = (Erreichte Punkte / Maximale Punkte) × 100
+                </div>
+                <div class="alert alert-info mb-0 small">
+                  <i class="bi bi-info-circle-fill me-2"></i>
+                  <strong>Maximale Punkte pro Frage:</strong> normale Frage = 4 &nbsp;|&nbsp; wichtige Frage = 4 × 2 = 8.
+                  Die Summe aller dieser Maximalwerte bildet den Nenner.
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+        <!-- Beispiel 1: Nähe vs. Anzahl -->
+        <div class="card card-tile mb-4">
+          <div class="card-body p-4">
+            <h2 class="h4 fw-semibold mb-1">
+              <i class="bi bi-lightbulb-fill text-warning me-2"></i>Nähe schlägt Anzahl
+            </h2>
+            <p class="text-secondary mb-4 small">Warum mehr exakte Übereinstimmungen nicht immer mehr Prozent bedeuten – 4 Fragen, alle mit <span class="answer-chip ja"><i class="bi bi-check-lg"></i>Ja</span> beantwortet.</p>
+
+            <!-- Partei A -->
+            <div class="mb-3">
+              <div class="d-flex align-items-center gap-2 mb-2">
+                <span class="fw-semibold">Partei A</span>
+                <span class="badge" style="background:rgba(184,128,0,.12); color:#7a5500; border:1px solid rgba(184,128,0,.25);">50 %</span>
+              </div>
+              <div class="table-responsive">
+                <table class="table table-bordered example-table mb-2">
+                  <thead><tr><th>#</th><th>Du</th><th>Partei</th><th>Basis&shy;punkte</th></tr></thead>
+                  <tbody>
+                    <tr><td>1</td><td><span class="answer-chip ja"><i class="bi bi-check-lg"></i>Ja</span></td><td><span class="answer-chip ja"><i class="bi bi-check-lg"></i>Ja</span></td><td class="text-success fw-semibold">4</td></tr>
+                    <tr><td>2</td><td><span class="answer-chip ja"><i class="bi bi-check-lg"></i>Ja</span></td><td><span class="answer-chip ja"><i class="bi bi-check-lg"></i>Ja</span></td><td class="text-success fw-semibold">4</td></tr>
+                    <tr><td>3</td><td><span class="answer-chip ja"><i class="bi bi-check-lg"></i>Ja</span></td><td><span class="answer-chip nein"><i class="bi bi-x-lg"></i>Nein</span></td><td class="text-danger fw-semibold">0</td></tr>
+                    <tr><td>4</td><td><span class="answer-chip ja"><i class="bi bi-check-lg"></i>Ja</span></td><td><span class="answer-chip nein"><i class="bi bi-x-lg"></i>Nein</span></td><td class="text-danger fw-semibold">0</td></tr>
+                  </tbody>
+                </table>
+              </div>
+              <div class="result-banner medium">
+                <span class="result-pct" style="color:#7a5500;">50 %</span>
+                <span class="text-muted">8 von 16 Punkten &nbsp;·&nbsp; 2 exakte Übereinstimmungen</span>
+              </div>
+            </div>
+
+            <hr class="my-3">
+
+            <!-- Partei B -->
+            <div class="mb-3">
+              <div class="d-flex align-items-center gap-2 mb-2">
+                <span class="fw-semibold">Partei B</span>
+                <span class="badge" style="background:rgba(184,128,0,.12); color:#7a5500; border:1px solid rgba(184,128,0,.25);">50 %</span>
+              </div>
+              <div class="table-responsive">
+                <table class="table table-bordered example-table mb-2">
+                  <thead><tr><th>#</th><th>Du</th><th>Partei</th><th>Basis&shy;punkte</th></tr></thead>
+                  <tbody>
+                    <tr><td>1</td><td><span class="answer-chip ja"><i class="bi bi-check-lg"></i>Ja</span></td><td><span class="answer-chip neutral"><i class="bi bi-dash"></i>Neutral</span></td><td class="fw-semibold" style="color:#7a5500;">2</td></tr>
+                    <tr><td>2</td><td><span class="answer-chip ja"><i class="bi bi-check-lg"></i>Ja</span></td><td><span class="answer-chip neutral"><i class="bi bi-dash"></i>Neutral</span></td><td class="fw-semibold" style="color:#7a5500;">2</td></tr>
+                    <tr><td>3</td><td><span class="answer-chip ja"><i class="bi bi-check-lg"></i>Ja</span></td><td><span class="answer-chip neutral"><i class="bi bi-dash"></i>Neutral</span></td><td class="fw-semibold" style="color:#7a5500;">2</td></tr>
+                    <tr><td>4</td><td><span class="answer-chip ja"><i class="bi bi-check-lg"></i>Ja</span></td><td><span class="answer-chip neutral"><i class="bi bi-dash"></i>Neutral</span></td><td class="fw-semibold" style="color:#7a5500;">2</td></tr>
+                  </tbody>
+                </table>
+              </div>
+              <div class="result-banner medium">
+                <span class="result-pct" style="color:#7a5500;">50 %</span>
+                <span class="text-muted">8 von 16 Punkten &nbsp;·&nbsp; 0 exakte Übereinstimmungen</span>
+              </div>
+            </div>
+
+            <hr class="my-3">
+
+            <!-- Partei C -->
+            <div class="mb-3">
+              <div class="d-flex align-items-center gap-2 mb-2">
+                <span class="fw-semibold">Partei C</span>
+                <span class="badge" style="background:rgba(25,135,84,.12); color:#0d6e42; border:1px solid rgba(25,135,84,.25);">62,5 %</span>
+              </div>
+              <div class="table-responsive">
+                <table class="table table-bordered example-table mb-2">
+                  <thead><tr><th>#</th><th>Du</th><th>Partei</th><th>Basis&shy;punkte</th></tr></thead>
+                  <tbody>
+                    <tr><td>1</td><td><span class="answer-chip ja"><i class="bi bi-check-lg"></i>Ja</span></td><td><span class="answer-chip ja"><i class="bi bi-check-lg"></i>Ja</span></td><td class="text-success fw-semibold">4</td></tr>
+                    <tr><td>2</td><td><span class="answer-chip ja"><i class="bi bi-check-lg"></i>Ja</span></td><td><span class="answer-chip neutral"><i class="bi bi-dash"></i>Neutral</span></td><td class="fw-semibold" style="color:#7a5500;">2</td></tr>
+                    <tr><td>3</td><td><span class="answer-chip ja"><i class="bi bi-check-lg"></i>Ja</span></td><td><span class="answer-chip neutral"><i class="bi bi-dash"></i>Neutral</span></td><td class="fw-semibold" style="color:#7a5500;">2</td></tr>
+                    <tr><td>4</td><td><span class="answer-chip ja"><i class="bi bi-check-lg"></i>Ja</span></td><td><span class="answer-chip neutral"><i class="bi bi-dash"></i>Neutral</span></td><td class="fw-semibold" style="color:#7a5500;">2</td></tr>
+                  </tbody>
+                </table>
+              </div>
+              <div class="result-banner good">
+                <span class="result-pct" style="color:#0d6e42;">62,5 %</span>
+                <span class="text-muted">10 von 16 Punkten &nbsp;·&nbsp; 1 exakte Übereinstimmung</span>
+              </div>
+            </div>
+
+            <div class="alert alert-info mb-0 mt-3 small">
+              <i class="bi bi-lightbulb-fill me-2"></i>
+              <strong>Fazit:</strong> Partei A hat 2-mal exakt Recht, landet aber gleichauf mit Partei B (50 %). Partei C gewinnt mit 62,5 %, obwohl sie nur 1 exakte Übereinstimmung hat - weil die Partei bei den übrigen 3 Fragen <em>Neutral</em> antwortet (Differenz 2) statt komplett dagegen zu sein wie bei Partei A (Differenz 4).
+            </div>
+          </div>
+        </div>
+
+        <!-- Beispiel 2: Gewichtung -->
+        <div class="card card-tile mb-4">
+          <div class="card-body p-4">
+            <h2 class="h4 fw-semibold mb-1">
+              <i class="bi bi-star-fill text-warning me-2"></i>Einfluss der Gewichtung
+            </h2>
+            <p class="text-secondary mb-4 small">Frage 3 wird als <span class="weight-badge"><i class="bi bi-star-fill"></i>Wichtig</span> markiert (×2). Du antwortest überall mit <span class="answer-chip ja"><i class="bi bi-check-lg"></i>Ja</span>.</p>
+
+            <!-- Partei D -->
+            <div class="mb-3">
+              <div class="d-flex align-items-center gap-2 mb-2">
+                <span class="fw-semibold">Partei D</span>
+                <span class="badge" style="background:rgba(184,128,0,.12); color:#7a5500; border:1px solid rgba(184,128,0,.25);">50 %</span>
+              </div>
+              <div class="table-responsive">
+                <table class="table table-bordered example-table mb-2">
+                  <thead><tr><th>#</th><th>Du</th><th>Partei</th><th>Gewicht</th><th>Punkte</th><th>Max</th></tr></thead>
+                  <tbody>
+                    <tr><td>1</td><td><span class="answer-chip ja"><i class="bi bi-check-lg"></i>Ja</span></td><td><span class="answer-chip ja"><i class="bi bi-check-lg"></i>Ja</span></td><td>×1</td><td class="text-success fw-semibold">4</td><td class="text-muted">4</td></tr>
+                    <tr><td>2</td><td><span class="answer-chip ja"><i class="bi bi-check-lg"></i>Ja</span></td><td><span class="answer-chip ja"><i class="bi bi-check-lg"></i>Ja</span></td><td>×1</td><td class="text-success fw-semibold">4</td><td class="text-muted">4</td></tr>
+                    <tr><td>3 <span class="weight-badge ms-1"><i class="bi bi-star-fill"></i>Wichtig</span></td><td><span class="answer-chip ja"><i class="bi bi-check-lg"></i>Ja</span></td><td><span class="answer-chip nein"><i class="bi bi-x-lg"></i>Nein</span></td><td>×2</td><td class="text-danger fw-semibold">0</td><td class="text-muted">8</td></tr>
+                  </tbody>
+                </table>
+              </div>
+              <div class="result-banner medium">
+                <span class="result-pct" style="color:#7a5500;">50 %</span>
+                <span class="text-muted">8 von 16 Punkten &nbsp;·&nbsp; 2 exakte Übereinstimmungen</span>
+              </div>
+            </div>
+
+            <hr class="my-3">
+
+            <!-- Partei E -->
+            <div class="mb-3">
+              <div class="d-flex align-items-center gap-2 mb-2">
+                <span class="fw-semibold">Partei E</span>
+                <span class="badge" style="background:rgba(25,135,84,.12); color:#0d6e42; border:1px solid rgba(25,135,84,.25);">62,5 %</span>
+              </div>
+              <div class="table-responsive">
+                <table class="table table-bordered example-table mb-2">
+                  <thead><tr><th>#</th><th>Du</th><th>Partei</th><th>Gewicht</th><th>Punkte</th><th>Max</th></tr></thead>
+                  <tbody>
+                    <tr><td>1</td><td><span class="answer-chip ja"><i class="bi bi-check-lg"></i>Ja</span></td><td><span class="answer-chip neutral"><i class="bi bi-dash"></i>Neutral</span></td><td>×1</td><td class="fw-semibold" style="color:#7a5500;">2</td><td class="text-muted">4</td></tr>
+                    <tr><td>2</td><td><span class="answer-chip ja"><i class="bi bi-check-lg"></i>Ja</span></td><td><span class="answer-chip ja"><i class="bi bi-check-lg"></i>Ja</span></td><td>×1</td><td class="text-success fw-semibold">4</td><td class="text-muted">4</td></tr>
+                    <tr><td>3 <span class="weight-badge ms-1"><i class="bi bi-star-fill"></i>Wichtig</span></td><td><span class="answer-chip ja"><i class="bi bi-check-lg"></i>Ja</span></td><td><span class="answer-chip neutral"><i class="bi bi-dash"></i>Neutral</span></td><td>×2</td><td class="fw-semibold" style="color:#7a5500;">4</td><td class="text-muted">8</td></tr>
+                  </tbody>
+                </table>
+              </div>
+              <div class="result-banner good">
+                <span class="result-pct" style="color:#0d6e42;">62,5 %</span>
+                <span class="text-muted">10 von 16 Punkten &nbsp;·&nbsp; 1 exakte Übereinstimmung</span>
+              </div>
+            </div>
+
+            <div class="alert alert-info mb-0 mt-3 small">
+              <i class="bi bi-lightbulb-fill me-2"></i>
+              <strong>Fazit:</strong> Partei D stimmt bei 2 Fragen exakt überein, scheitert aber bei der <em>wichtigen</em> Frage komplett (0 von 8 Punkten). Partei E hat nur 1 exakte Übereinstimmung, holt aber 4 von 8 möglichen Punkten bei der wichtigen Frage und kommt deshalb auf 62,5 %.
+            </div>
+          </div>
+        </div>
+
+        <!-- Zusammenfassung -->
+        <div class="card card-tile mb-5">
+          <div class="card-body p-4">
+            <h2 class="h4 fw-semibold mb-4">
+              <i class="bi bi-check-circle-fill text-success me-2"></i>Zusammenfassung
+            </h2>
+            <div class="row g-3">
+              <div class="col-sm-4">
+                <div class="summary-tile h-100" style="background:rgba(25,135,84,.07); border:1px solid rgba(25,135,84,.2);">
+                  <div class="tile-icon" style="background:rgba(25,135,84,.15);">
+                    <i class="bi bi-check-circle-fill" style="color:#0d6e42;"></i>
+                  </div>
+                  <div class="fw-semibold mb-1">Nähe zählt</div>
+                  <p class="small text-secondary mb-0">Parteien, die deiner Meinung <em>nahe</em> sind, werden besser bewertet als solche mit extremen Gegenpositionen.</p>
+                </div>
+              </div>
+              <div class="col-sm-4">
+                <div class="summary-tile h-100" style="background:rgba(184,128,0,.07); border:1px solid rgba(184,128,0,.2);">
+                  <div class="tile-icon" style="background:rgba(184,128,0,.13);">
+                    <i class="bi bi-exclamation-triangle-fill" style="color:#7a5500;"></i>
+                  </div>
+                  <div class="fw-semibold mb-1">Kein 1:1-Verhältnis</div>
+                  <p class="small text-secondary mb-0">Die Anzahl exakter Übereinstimmungen spiegelt den Prozentsatz <strong>nicht direkt</strong> wider.</p>
+                </div>
+              </div>
+              <div class="col-sm-4">
+                <div class="summary-tile h-100" style="background:rgba(48,95,105,.07); border:1px solid rgba(48,95,105,.2);">
+                  <div class="tile-icon" style="background:rgba(48,95,105,.12);">
+                    <i class="bi bi-star-fill" style="color:var(--accent-primary);"></i>
+                  </div>
+                  <div class="fw-semibold mb-1">Gewichtung nutzen</div>
+                  <p class="small text-secondary mb-0">Markiere Themen, die dir wichtig sind – so beeinflusst du das Ergebnis gezielt.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+ <section class="cta-section py-5">
+    <div class="hero-card bg-primary text-center fade-in">
+        <div class="card-body py-5">
+            <div class="container">
+                <div class="row justify-content-center">
+                    <div class="col-lg-8">
+                        <h2 class="h2 text-white fw-bold mb-3">Bereit für deinen Wahlcheck?</h2>
+                        <p class="lead text-white opacity-90 mb-4">Jetzt weißt du, wie die Berechnung funktioniert. Teste es selbst!</p>
+                        <a href="wahlcheck.html" class="btn btn-light btn-lg">
+                            <i class="bi bi-arrow-right-circle me-2"></i>
+                            Zum Wahlcheck
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+{% endblock %}

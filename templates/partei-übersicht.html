@@ -1,0 +1,71 @@
+{% extends "base.html" %}
+
+{% block title %}Parteien Übersicht - Kladomat{% endblock %}
+
+{% block extra_js %}
+<script defer src="./static/js/party-overview.js"></script>
+{% endblock %}
+
+{% block content %}
+<!-- Hero Section -->
+<section class="hero-section mb-4">
+    <div class="hero-card bg-primary fade-in">
+        <div class="card-body py-4">
+            <div class="container">
+                <div class="row align-items-center">
+                    <div class="col-lg-8">
+                        <h1 class="h2 mb-2 text-white">
+                            <i class="bi bi-people-fill me-2"></i>
+                            Parteien im Überblick
+                        </h1>
+                        <p class="mb-0 text-white opacity-90">
+                            Erfahre mehr über die Parteien und ihre Positionen zu den wichtigsten Themen
+                        </p>
+                    </div>
+                    <div class="col-lg-4 text-lg-end mt-3 mt-lg-0">
+                        <a href="wahlcheck.html" class="btn btn-light">
+                            <i class="bi bi-play-fill me-2"></i>
+                            Zum Wahlcheck
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<div class="container my-5">
+    <div class="party-grid" id="partySelection">
+        {% for party in parties %}
+        <a href="partei-{{ party.uid }}.html" class="party-option text-decoration-none" data-party-id="{{ party.uid }}">
+            <div class="d-flex flex-column align-items-center h-100">
+                {% if party.logo %}
+                <img src="{{ party.logo }}" alt="{{ party.name }}" class="party-logo">
+                {% endif %}
+                <div class="party-name">{{ party.name }}</div>
+                {% if party.full_name and party.full_name != party.name %}
+                <div class="party-full-name">{{ party.full_name }}</div>
+                {% endif %}
+            </div>
+        </a>
+        {% endfor %}
+    </div>
+
+    <div class="row mt-5 pt-4">
+        <div class="col-12 text-center">
+            <div class="card card-tile bg-light border-0">
+                <div class="card-body py-4">
+                    <h3 class="h4 mb-3 fw-semibold">Bereit für den Wahlcheck?</h3>
+                    <p class="text-muted mb-4">
+                        Beantworte 30 Thesen und finde heraus, welche Partei am besten zu deinen Überzeugungen passt.
+                    </p>
+                    <a href="wahlcheck.html" class="btn btn-primary btn-lg">
+                        <i class="bi bi-check2-square me-2"></i>
+                        Wahlcheck starten
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}

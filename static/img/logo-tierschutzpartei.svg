@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   id="Ebene_1"
+   viewBox="0 0 113.94001 113.94"
+   version="1.1"
+   sodipodi:docname="logo-tierschutzpartei.svg"
+   width="113.94"
+   height="113.94"
+   inkscape:version="1.4.3 (0d15f75, 2025-12-25)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview34"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:zoom="0.84666582"
+     inkscape:cx="23.622071"
+     inkscape:cy="87.992214"
+     inkscape:window-width="1920"
+     inkscape:window-height="1009"
+     inkscape:window-x="-8"
+     inkscape:window-y="688"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="Ebene_1" />
+  <defs
+     id="defs1">
+    <style
+       id="style1">.cls-1{fill:#0091f0;}.cls-2{fill:#19aa5a;}.cls-3{fill:#ffd200;}.cls-4{fill:#f03c32;}.cls-5{fill:#fff;}.cls-6{fill:#faa023;}.cls-7{fill:#5a3296;}</style>
+  </defs>
+  <path
+     class="cls-5"
+     d="m 56.97,113.94 c 31.51,0 56.97,-25.46 56.97,-56.97 C 113.94,25.46 88.48,0 56.97,0 25.46,0 0,25.46 0,56.97 c 0,31.51 25.46,56.97 56.97,56.97 z"
+     id="path28" />
+  <path
+     class="cls-6"
+     d="M 41.22,59.29 V 30.48 c 0,-3.52 -2.85,-6.36 -6.36,-6.36 -3.51,0 -6.36,2.85 -6.36,6.36 v 16.29 c 0,1.56 0.4,2.51 0.4,2.51 1.86,4.11 5.63,8 12.32,10.01 z"
+     id="path29" />
+  <path
+     class="cls-3"
+     d="m 49.76,60.47 c 2.51,0 4.52,-0.5 6.2,-1.17 V 19.44 c 0,-3.52 -2.85,-6.36 -6.36,-6.36 -3.51,0 -6.36,2.85 -6.36,6.36 v 40.2 c 2.01,0.5 4.19,0.84 6.53,0.84 v 0 z"
+     id="path30" />
+  <path
+     class="cls-2"
+     d="M 66.35,47.74 C 67.69,46.4 69.2,45.4 70.7,44.89 V 19.1 c 0,-3.52 -2.85,-6.36 -6.36,-6.36 -3.51,0 -6.36,2.85 -6.36,6.36 v 39.02 c 3.85,-2.68 5.19,-7.2 8.37,-10.38 z"
+     id="path31" />
+  <path
+     class="cls-1"
+     d="m 85.44,30.15 c 0,-3.58 -2.95,-6.47 -6.56,-6.36 -3.48,0.1 -6.17,3.14 -6.17,6.63 v 14.14 c 4.69,-0.67 11.12,2.92 12.73,8.75 z"
+     id="path32" />
+  <path
+     class="cls-4"
+     d="m 34.62,61.68 c 0,-3.52 -2.85,-6.36 -6.36,-6.36 -3.51,0 -6.36,2.85 -6.36,6.36 0,38.02 32.98,39.53 33.66,39.53 h 0.4 V 88.47 C 53.4,88.27 34.62,86.5 34.62,61.68 Z"
+     id="path33" />
+  <path
+     class="cls-7"
+     d="m 85.67,55.32 c -3.52,0 -6.36,2.85 -6.36,6.36 0,24.82 -18.78,26.59 -21.34,26.79 v 12.74 h 0.4 c 0.68,0 33.66,-1.51 33.66,-39.53 0,-3.52 -2.85,-6.36 -6.36,-6.36 z"
+     id="path34" />
+</svg>
