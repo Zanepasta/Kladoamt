@@ -62,35 +62,6 @@ Zum anpassen der Daten `static/data/elections.json` bearbeiten.
 - Antworten und Begründungen aktualisieren
 - Parteien verwalten
 
-Struktur:
-```json
-{
-  "questions": [
-    {
-      "id": "q1",
-      "question": "...",
-      "rating_type": "agree_disagree"
-    }
-  ],
-  "parties": [
-    {
-      "uid": "mueller",
-      "name": "Max Müller",
-      "party": "...",
-      "description": "...",
-      "image": "img/parties/mueller.jpg",
-      "responses": [
-        {
-          "question_id": "q1",
-          "answer": 1,
-          "justification": "..."
-        }
-      ]
-    }
-  ]
-}
-```
-
 ## Technische Details
 
 ### Begründung Pre-Rendering
@@ -125,15 +96,3 @@ electionData = window.__ELECTION_DATA;
 ```
 
 **Keine fetch()-Anfragen mehr nötig!**
-
----
-
-## 📋 ToDo:
-[] Styling (Wahlorientierung), auf einheitliches Styling achten
-[] Parteien Übersicht - mit allen Parteien
-[] Parteien Profile - mit Infotext etc.
-[] Parteien Partei Übersicht - für alle vertretenden Parteien
-[] Parteien Partei Profil - mit Infotext etc. 
-[] Datenschutz-Seite erstellen, Platzhalter
-[] Impressum erstellen, Platzhalter
-[] Logos, Bilder einfügen
